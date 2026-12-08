@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+<title>LILIANA OS</title>
+
+<style>
+:root{
+  --bg:#080a09;
+  --card:#0e1210;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --line:#253029;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  background:radial-gradient(circle at 50% -10%,#142019 0,#080a09 34%);
+  color:var(--text);
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  line-height:1.65;
+}
+
+.wrap{
+  width:min(100%,680px);
+  margin:auto;
+  padding:22px 18px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:.06em;
+}
+
+.online{color:var(--green)}
+
+.hero{
+  min-height:82svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:30px 0;
+}
+
+h1{
+  font-size:clamp(48px,15vw,78px);
+  line-height:.92;
+  margin:16px 0 22px;
+  letter-spacing:-.07em;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.2;
+  margin:0 0 14px;
+}
+
+h3{
+  font-size:18px;
+  margin:0 0 10px;
+}
+
+.lead{font-size:19px}
+.muted{color:var(--muted)}
+
+.terminal{
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.08em;
+}
+
+.actions{
+  display:grid;
+  gap:10px;
+  margin-top:26px;
+}
+
+.btn{
+  display:block;
+  min-height
+  
