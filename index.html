@@ -1,117 +1,773 @@
 <!doctype html>
 <html lang="cs">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080a09">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
 
-  <title>LILIANA OS</title>
+<title>LILIANA OS</title>
 
-  <style>
-    :root {
-      --bg: #080a09;
-      --card: #0e1210;
-      --card2: #131a16;
-      --text: #f2f5f3;
-      --muted: #919a94;
-      --green: #68ff91;
-      --line: #253029;
-      --purple: #b89cff;
-    }
+<style>
 
-    * {
-      box-sizing: border-box;
-    }
+:root {
+  --bg:#080a09;
+  --card:#0e1210;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --line:#253029;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+* {
+  box-sizing:border-box;
+}
 
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at 50% -10%, #173020 0%, #080a09 38%),
-        #080a09;
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-    }
+html {
+  scroll-behavior:smooth;
+}
 
-    .wrap {
-      width: min(920px, 92%);
-      margin: auto;
-    }
+body {
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #142019 0,
+      #080a09 34%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.65;
+}
 
-    header {
-      min-height: 92vh;
-      display: flex;
-      align-items: center;
-      text-align: center;
-      padding: 50px 0;
-    }
+.wrap {
+  width:min(100%,680px);
+  margin:auto;
+  padding:22px 18px 72px;
+}
 
-    .hero {
-      width: 100%;
-    }
+.top {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  color:var(--muted);
+  font-size:11px;
+}
 
-    .status {
-      color: var(--green);
-      font-family: monospace;
-      letter-spacing: 2px;
-      font-size: 13px;
-    }
+.online {
+  color:var(--green);
+}
 
-    h1 {
-      font-family: monospace;
-      font-size: clamp(46px, 13vw, 95px);
-      line-height: 1;
-      margin: 22px 0;
-      letter-spacing: 4px;
-    }
+.hero {
+  min-height:82svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:30px 0;
+}
 
-    .cursor {
-      color: var(--green);
-    }
+.terminal {
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.08em;
+}
 
-    .lead {
-      color: #c7cec9;
-      font-size: 19px;
-      max-width: 600px;
-      margin: 0 auto 32px;
-    }
+h1 {
+  font-size:clamp(48px,15vw,78px);
+  line-height:.92;
+  margin:16px 0 22px;
+  letter-spacing:-.07em;
+}
 
-    .enter {
-      display: inline-block;
-      padding: 14px 24px;
-      border: 1px solid var(--green);
-      border-radius: 8px;
-      color: var(--green);
-      text-decoration: none;
-      font-family: monospace;
-    }
+h2 {
+  font-size:26px;
+  line-height:1.2;
+  margin:0 0 16px;
+}
 
-    .enter:hover {
-      color: #071009;
-      background: var(--green);
-    }
+h3 {
+  font-size:18px;
+  margin:8px 0 10px;
+}
 
-    .system-line {
-      margin: 25px 0;
-      height: 1px;
-      background: var(--line);
-    }
+.lead {
+  font-size:19px;
+}
 
-    main {
-      padding-bottom: 70px;
-    }
+.muted {
+  color:var(--muted);
+}
 
-    .section-title {
-      font-family: monospace;
-      color: var(--green);
-      margin: 55px 0 20px;
-    }
+.actions {
+  display:grid;
+  gap:10px;
+  margin-top:26px;
+}
 
-    .grid {
-      display: grid;
-      grid
-      
+.btn {
+  display:block;
+  min-height:50px;
+  border:1px solid var(--green);
+  color:var(--green);
+  padding:14px 16px;
+  text-decoration:none;
+  border-radius:4px;
+}
+
+.btn.primary {
+  background:var(--green);
+  color:#041007;
+  font-weight:700;
+}
+
+.section {
+  padding:52px 0;
+  border-top:1px solid var(--line);
+}
+
+.quote {
+  font-size:22px;
+  line-height:1.4;
+  border-left:2px solid var(--green);
+  padding-left:18px;
+  margin:28px 0;
+}
+
+.grid {
+  display:grid;
+  gap:14px;
+}
+
+.card {
+  display:block;
+  border:1px solid var(--line);
+  background:
+    linear-gradient(
+      180deg,
+      #101512,
+      #0b0e0c
+    );
+  padding:22px 18px;
+  border-radius:7px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.card .go {
+  color:var(--green);
+  margin-top:15px;
+}
+
+.status {
+  border:1px solid var(--green);
+  padding:20px;
+  border-radius:7px;
+}
+
+.status div {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  border-bottom:1px solid var(--line);
+  padding:8px 0;
+  font-size:13px;
+}
+
+.status div:last-child {
+  border-bottom:0;
+}
+
+.footer {
+  text-align:center;
+  padding-top:55px;
+  color:var(--muted);
+}
+
+@media(min-width:580px) {
+
+  .grid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .actions {
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+
+<span>
+LILIANA OS / HOME
+</span>
+
+<span class="online">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<p class="terminal">
+VERSION 1.0 · STATUS: WORK IN PROGRESS
+</p>
+
+<h1>
+LILIANA<br>
+OS
+</h1>
+
+<p class="lead">
+Operační systém pro člověka,
+který se začal probouzet.
+</p>
+
+<p>
+Vítej.
+</p>
+
+<p>
+Tohle není návod, jak být dokonalý.<br>
+Tohle je systém, jak začít chápat sebe.
+</p>
+
+<nav class="actions">
+
+<a class="btn primary" href="#system">
+ENTER SYSTEM
+</a>
+
+<a class="btn" href="#start">
+START HERE
+</a>
+
+<a class="btn" href="updates.html">
+LATEST UPDATE
+</a>
+
+</nav>
+
+</section>
+
+
+<section class="section" id="start">
+
+<p class="terminal">
+INITIALIZING...
+</p>
+
+<h2>
+Možná máš pocit,
+že něco nesedí.
+</h2>
+
+<p>
+V životě.<br>
+V lidech.<br>
+Ve světě.<br>
+Nebo v tobě.
+</p>
+
+<p class="muted">
+Věci, které ti dřív připadaly normální,
+najednou normální nejsou.
+</p>
+
+<p class="quote">
+Možná ses neztratil.
+<br><br>
+<strong>
+Možná ses jen začal probouzet.
+</strong>
+</p>
+
+<a class="btn" href="#system">
+BEGIN →
+</a>
+
+</section>
+
+
+<section class="section" id="system">
+
+<p class="terminal">
+03 / SELECT MODULE_
+</p>
+
+<h2>
+SYSTEM
+</h2>
+
+<div class="grid">
+
+
+<a class="card" href="#book">
+
+<span>📕</span>
+
+<h3>
+LILIANA OS 1.0
+</h3>
+
+<p>
+Duchovní cesta.
+Tady to začalo.
+</p>
+
+<div class="go">
+OPEN BOOK →
+</div>
+
+</a>
+
+
+<a class="card" href="updates.html">
+
+<span>📝</span>
+
+<h3>
+UPDATES
+</h3>
+
+<p>
+Nové články, zkušenosti
+a změny pohledu.
+</p>
+
+<div class="go">
+VIEW UPDATES →
+</div>
+
+</a>
+
+
+<a class="card" href="#features">
+
+<span>🧠</span>
+
+<h3>
+NEW FEATURES
+</h3>
+
+<p>
+Nové myšlenky
+a uvědomění.
+</p>
+
+<div class="go">
+DISCOVER →
+</div>
+
+</a>
+
+
+<a class="card" href="#bugs">
+
+<span>🐞</span>
+
+<h3>
+BUGS
+</h3>
+
+<p>
+Strach, ego
+a staré vzorce.
+</p>
+
+<div class="go">
+FIND BUGS →
+</div>
+
+</a>
+
+
+<a class="card" href="#repair">
+
+<span>🔧</span>
+
+<h3>
+SYSTEM REPAIR
+</h3>
+
+<p>
+Práce na sobě
+bez potřeby být dokonalý.
+</p>
+
+<div class="go">
+START REPAIR →
+</div>
+
+</a>
+
+
+<a class="card" href="#cleanup">
+
+<span>🧹</span>
+
+<h3>
+CLEAN UP
+</h3>
+
+<p>
+Staré myšlenky.
+Staré vztahy.
+Staré verze sebe.
+</p>
+
+<div class="go">
+CLEAN SYSTEM →
+</div>
+
+</a>
+
+
+<a class="card" href="#restart">
+
+<span>🔄</span>
+
+<h3>
+RESTART
+</h3>
+
+<p>
+Když staré nastavení života
+přestane fungovat.
+</p>
+
+<div class="go">
+RESTART →
+</div>
+
+</a>
+
+
+<a class="card" href="#create">
+
+<span>✨</span>
+
+<h3>
+CREATE
+</h3>
+
+<p>
+Myšlenka.
+Záměr.
+Rozhodnutí.
+Akce.
+</p>
+
+<div class="go">
+CREATE →
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+
+<section class="section" id="book">
+
+<p class="terminal">
+CURRENT VERSION
+</p>
+
+<h2>
+LILIANA OS 1.0
+</h2>
+
+<p class="muted">
+DUCHOVNÍ CESTA
+</p>
+
+<p>
+01 / Probuzení<br>
+02 / Realita &amp; vesmír<br>
+03 / Chaos mezi lidmi<br>
+04 / Rituály<br>
+05 / Manifestace<br>
+06 / Duchovno za 0 Kč<br>
+07 / Moje cesta<br>
+08 / Závěr
+</p>
+
+</section>
+
+
+<section class="section" id="features">
+
+<p class="terminal">
+NEW FEATURES_
+</p>
+
+<h2>
+Nové věci nainstalovány.
+</h2>
+
+<p>
+Myšlenky, uvědomění
+a nové způsoby,
+jak se dívat na sebe a život.
+</p>
+
+</section>
+
+
+<section class="section" id="bugs">
+
+<p class="terminal">
+ERROR DETECTED.
+</p>
+
+<h2>
+BUGS
+</h2>
+
+<p>
+Strach.
+Ego.
+Staré vzorce.
+Přehnané přemýšlení.
+</p>
+
+<p class="quote">
+Ne všechno,
+co běží v tvojí hlavě,
+je pravda.
+</p>
+
+</section>
+
+
+<section class="section" id="repair">
+
+<p class="terminal">
+REPAIR MODE ACTIVE.
+</p>
+
+<h2>
+SYSTEM REPAIR
+</h2>
+
+<p>
+Nemusíš se stát někým jiným.
+</p>
+
+<p>
+Někdy jen potřebuješ pochopit,
+co už ti neslouží.
+</p>
+
+</section>
+
+
+<section class="section" id="cleanup">
+
+<p class="terminal">
+REMOVING UNNECESSARY FILES...
+</p>
+
+<h2>
+CLEAN UP
+</h2>
+
+<p>
+Staré myšlenky.<br>
+Staré vztahy.<br>
+Staré přesvědčení.<br>
+Staré verze sebe.
+</p>
+
+<p class="quote">
+DELETE OLD VERSION?
+<br>
+<strong>YES.</strong>
+</p>
+
+</section>
+
+
+<section class="section" id="restart">
+
+<p class="terminal">
+RESTART REQUIRED.
+</p>
+
+<h2>
+RESTART
+</h2>
+
+<p>
+Někdy update nestačí.
+</p>
+
+<p>
+Někdy přijde chvíle,
+kdy si uvědomíš:
+</p>
+
+<p class="quote">
+<strong>
+Takhle už dál žít nechci.
+</strong>
+</p>
+
+</section>
+
+
+<section class="section" id="create">
+
+<p class="terminal">
+COMMAND MODE_
+</p>
+
+<h2>
+CREATE
+</h2>
+
+<p>
+Myšlenka → záměr → rozhodnutí → akce → realita.
+</p>
+
+<p>
+Nečekej,
+až se život vytvoří sám.
+</p>
+
+</section>
+
+
+<section class="section">
+
+<p class="terminal">
+ABOUT THIS SYSTEM
+</p>
+
+<h2>
+Nemám všechny odpovědi.
+</h2>
+
+<p>
+LILIANA OS nevzniká proto,
+že bych měla všechny odpovědi.
+</p>
+
+<p>
+Vzniká proto,
+že jsem začala mít otázky.
+</p>
+
+<p>
+Je to moje cesta,
+moje poznámky,
+moje chyby,
+moje objevy
+a moje měnící se pohledy na život.
+</p>
+
+<p class="quote">
+<strong>
+Nechci ti říkat,
+čemu máš věřit.
+</strong>
+<br><br>
+Chci tě přimět,
+abys začal zjišťovat,
+čemu věříš ty.
+</p>
+
+</section>
+
+
+<section class="section">
+
+<p class="terminal">
+SYSTEM STATUS
+</p>
+
+<div class="status">
+
+<div>
+<span>ONLINE</span>
+<strong class="online">●</strong>
+</div>
+
+<div>
+<span>CURRENT VERSION</span>
+<strong>1.0</strong>
+</div>
+
+<div>
+<span>UPDATES</span>
+<strong>IN PROGRESS</strong>
+</div>
+
+<div>
+<span>BUGS</span>
+<strong>STILL EXIST</strong>
+</div>
+
+<div>
+<span>LEARNING</span>
+<strong>ACTIVE</strong>
+</div>
+
+<div>
+<span>FINAL VERSION</span>
+<strong>DOES NOT EXIST</strong>
+</div>
+
+</div>
+
+<h2 style="margin-top:30px">
+STATUS: WORK IN PROGRESS
+</h2>
+
+<p>
+Protože člověk není hotový produkt.
+A možná ani nikdy nebude.
+</p>
+
+<a class="btn primary" href="#home">
+ENTER LILIANA OS ↑
+</a>
+
+</section>
+
+
+<footer class="footer">
+
+END OF HOME_
+
+<br>
+
+<span class="online">
+SYSTEM ONLINE ●
+</span>
+
+<br><br>
+
+Welcome to LILIANA OS. 🖤
+
+</footer>
+
+</main>
+
+</body>
+</html>
