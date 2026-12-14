@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUG 004 | LILIANA OS</title>
+
+<style>
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#302525;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #241313 0,
+      #080a09 36%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{color:var(--green)}
+.red{color:var(--red)}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(37px,12vw,64px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--red);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0d0b0b;
+}
+
+.check-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+}
+
+.status{
+  color:var(--red);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  margin-top:12px;
+  border:1px solid var(--green);
+  border-radius:5px;
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+}
+</style>
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+<span>LILIANA OS / BUG 004</span>
+<span class="green">SYSTEM ONLINE ●</span>
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+BUG 004 / SELF PRIORITY LOW
+</p>
+
+<h1>
+JO, JASNĚ,<br>
+V POHODĚ
+</h1>
+
+<p class="red">
+FALSE YES DETECTED...
+</p>
+
+<p>
+Navenek:
+</p>
+
+<p>
+<strong>
+„Jo, jasně.“
+</strong>
+</p>
+
+<p>
+Uvnitř:
+</p>
+
+<p>
+<strong>
+„Ani omylem.“
+</strong>
+</p>
+
+<p>
+Výborný systém. 😂
+</p>
+
+</section>
+
+
+<article class="content">
+
+<h2>
+Ano, které vůbec není ano
+</h2>
+
+<p>
+Někdy něco nechci.
+</p>
+
+<p>
+Něco mi vadí.
+</p>
+
+<p>
+Někam se mi nechce.
+</p>
+
+<p>
+Na něco nemám energii.
+</p>
+
+<p>
+A přesto ze mě vypadne:
+</p>
+
+<p class="quote">
+<strong>
+„Jo, v pohodě.“
+</strong>
+</p>
+
+<p>
+Proč?
+</p>
+
+<p>
+Protože nechci být nepříjemná.
+</p>
+
+<p>
+Protože nechci někoho zklamat.
+</p>
+
+<p>
+Protože se mi nechce vysvětlovat proč.
+</p>
+
+<p>
+Nebo protože je někdy jednodušší
+říct ANO druhému
+než NE nahlas.
+</p>
+
+
+<div class="log">
+
+<strong>FALSE YES LOOP_</strong>
+
+<p>
+Nechci.
+</p>
+
+<p>↓</p>
+
+<p>
+Řeknu ano.
+</p>
+
+<p>↓</p>
+
+<p>
+Udělám to.
+</p>
+
+<p>↓</p>
+
+<p>
+Jsem nasraná.
+</p>
+
+<p>↓</p>
+
+<p>
+Na koho?
+</p>
+
+<p>
+No hlavně sama na sebe. 😄
+</p>
+
+</div>
+
+
+<h2>
+Nikdo mi přitom nečetl myšlenky
+</h2>
+
+<p>
+Tohle je docela důležitá část.
+</p>
+
+<p>
+Když nahlas řeknu:
+</p>
+
+<p class="quote">
+<strong>
+„Jasně, v pohodě.“
+</strong>
+</p>
+
+<p>
+tak druhý člověk
+nemusí mít absolutně tušení,
+že uvnitř jedu:
+</p>
+
+<p class="quote">
+<strong>
+„NENÍ TO V POHODĚ.“
+</strong>
+</p>
+
+<p>
+A potom můžu čekat,
+že si toho člověk všimne.
+</p>
+
+<p>
+Že pozná tón.
+</p>
+
+<p>
+Že mu dojde,
+co jsem „opravdu myslela“.
+</p>
+
+<p>
+A když mu to nedojde?
+</p>
+
+<p>
+Jsem ještě víc naštvaná.
+</p>
+
+<p>
+Skvělý. 😂
+</p>
+
+
+<h2>
+Říct NE mi někdy připadá větší než je
+</h2>
+
+<p>
+Moje hlava umí z obyčejného:
+</p>
+
+<p class="command">
+NE.
+</p>
+
+<p>
+udělat skoro mezinárodní incident.
+</p>
+
+<p>
+Co když se urazí?
+</p>
+
+<p>
+Co když budu za krávu?
+</p>
+
+<p>
+Co když se naštve?
+</p>
+
+<p>
+Co když si bude myslet,
+že jsem sobecká?
+</p>
+
+<p>
+A tak radši někdy řeknu ano.
+</p>
+
+<p>
+Jenže tím jsem ten problém
+nevyřešila.
+</p>
+
+<p class="quote">
+<strong>
+Jen jsem ho přesunula
+zvenku dovnitř.
+</strong>
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+BUG CHECK_
+</div>
+
+<p>
+Chci to opravdu?
+</p>
+
+<p>
+Nebo se jen bojím říct ne?
+</p>
+
+<p>
+Kdyby se druhý člověk neurazil,
+co bych odpověděla?
+</p>
+
+<p>
+Potřebuju se opravdu
+obhajovat?
+</p>
+
+<p>
+Nebo můžu jednoduše říct,
+že mi to nevyhovuje?
+</p>
+
+</div>
+
+
+<h2>
+Ale nechci zase skončit na druhém extrému
+</h2>
+
+<p>
+Protože ani to nedává smysl.
+</p>
+
+<p>
+Nechci teď každému
+automaticky říkat NE
+jen proto,
+že jsem objevila hranice. 😄
+</p>
+
+<p>
+Někdy udělám něco
+pro člověka,
+kterého mám ráda.
+</p>
+
+<p>
+I když se mi zrovna
+úplně nechce.
+</p>
+
+<p>
+A to může být v pořádku.
+</p>
+
+<p>
+Rozdíl pro mě je:
+</p>
+
+<p class="quote">
+<strong>
+Dělám to proto,
+že jsem se tak rozhodla?
+
+Nebo proto,
+že mám strach říct ne?
+</strong>
+</p>
+
+
+<h2>
+Nový program
+</h2>
+
+<p>
+Nemusím být nepříjemná.
+</p>
+
+<p>
+Nemusím psát slohovku.
+</p>
+
+<p>
+Nemusím vymyslet
+dokonalou výmluvu.
+</p>
+
+<p>
+Můžu říct:
+</p>
+
+<p class="command">
+„NE, TOHLE MI NEVYHOVUJE.“
+</p>
+
+<p>
+Nebo:
+</p>
+
+<p class="command">
+„DNESKA NE.“
+</p>
+
+<p>
+Nebo prostě:
+</p>
+
+<p class="command">
+„NE.“
+</p>
+
+<p>
+A svět se možná
+dokonce bude točit dál. 😄
+</p>
+
+
+<p class="status">
+BUG IDENTIFIED ✓
+
+<br><br>
+
+SELF PRIORITY:
+RESTORING...
+</p>
+
+
+<a class="btn primary" href="bug-005.html">
+NEXT BUG: VÍM, ŽE MI TO VADÍ →
+</a>
+
+<a class="btn" href="bug-003.html">
+← PREVIOUS BUG: CO NEJHORŠÍHO SE MŮŽE STÁT?
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+BUG 004 LOGGED ✓
+
+<br><br>
+
+<span class="red">
+FALSE YES MAY RETURN.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL RUNNING ●
+</span>
+
+</footer>
+
+</main>
+
+</body>
+</html>
