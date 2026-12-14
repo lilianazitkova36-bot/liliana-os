@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUGS | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --card:#0e1210;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#253029;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #201414 0,
+      #080a09 34%
+    );
+
+  color:var(--text);
+
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+
+  line-height:1.6;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:22px 18px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+
+  color:var(--muted);
+  font-size:11px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.red{
+  color:var(--red);
+}
+
+.hero{
+  padding:70px 0 50px;
+}
+
+.system{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(48px,15vw,78px);
+  line-height:.92;
+  letter-spacing:-.06em;
+  margin:14px 0 25px;
+}
+
+.intro{
+  font-size:19px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:4px 0 4px 17px;
+  margin:28px 0;
+  font-size:20px;
+}
+
+.counter{
+  margin-top:28px;
+  padding:14px 16px;
+
+  border:1px solid var(--red);
+  border-radius:5px;
+
+  color:var(--red);
+}
+
+.feed{
+  display:grid;
+  gap:14px;
+}
+
+.bug{
+  padding:23px 18px;
+
+  border:1px solid var(--line);
+  border-radius:7px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.number{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.1em;
+  margin:0 0 10px;
+}
+
+.bug h2{
+  margin:0 0 14px;
+  font-size:22px;
+  line-height:1.25;
+}
+
+.bug p{
+  margin:10px 0;
+}
+
+.highlight{
+  font-size:17px;
+  font-weight:700;
+}
+
+.status{
+  color:var(--red);
+  font-size:12px;
+  margin-top:18px;
+}
+
+.transition{
+  margin-top:50px;
+
+  border:1px solid var(--green);
+  border-radius:7px;
+
+  padding:22px 18px;
+
+  background:#0b0e0c;
+}
+
+.transition-title{
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+.btn{
+  display:block;
+
+  border:1px solid var(--green);
+  border-radius:4px;
+
+  color:var(--green);
+
+  text-decoration:none;
+
+  padding:14px 16px;
+  margin-top:14px;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+
+  font-weight:700;
+}
+
+.footer{
+  margin-top:55px;
+  padding-top:35px;
+
+  border-top:1px solid var(--line);
+
+  text-align:center;
+  color:var(--muted);
+}
+
+</style>
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+
+<header class="top">
+
+<span>
+LILIANA OS / BUGS
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="system">
+ERROR DETECTED ●
+</p>
+
+<h1>
+BUGS
+</h1>
+
+<p class="intro">
+Staré programy,
+které mi občas
+pěkně rozbijí systém.
+</p>
+
+<p class="quote">
+<strong>
+BUGS ARE NOT YOUR IDENTITY.
+</strong>
+
+<br><br>
+
+Chyba v systému
+není celý systém.
+</p>
+
+<div class="counter">
+8 BUGS DETECTED
+</div>
+
+</section>
+
+
+<section class="feed">
+
+
+<article class="bug">
+
+<p class="number">
+BUG 001
+</p>
+
+<h2>
+FEAR OF BEING LEFT
+</h2>
+
+<p>
+„Stejně mě jednou opustí.“
+</p>
+
+<p class="highlight">
+A tak někdy začnu řešit konec
+ještě dřív,
+než vůbec přijde.
+</p>
+
+<p class="status">
+ABANDONMENT WARNING
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 002
+</p>
+
+<h2>
+OVERTHINKING
+</h2>
+
+<p>
+Jedna situace.
+</p>
+
+<p class="highlight">
+48 scénářů.
+
+Ani jeden se zatím nestal. 😄
+</p>
+
+<p class="status">
+CPU OVERLOAD DETECTED
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 003
+</p>
+
+<h2>
+WORST CASE MODE
+</h2>
+
+<p>
+Něco se stane.
+</p>
+
+<p>
+A moje hlava?
+</p>
+
+<p class="highlight">
+Okamžitě načte
+nejhorší možnou variantu.
+</p>
+
+<p class="status">
+CATASTROPHE MODE ACTIVE
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 004
+</p>
+
+<h2>
+PEOPLE PLEASING
+</h2>
+
+<p>
+Řeknu ano ostatním.
+</p>
+
+<p class="highlight">
+A potom zjistím,
+že jsem řekla ne sama sobě.
+</p>
+
+<p class="status">
+SELF PRIORITY LOW
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 005
+</p>
+
+<h2>
+IGNORE BOUNDARIES
+</h2>
+
+<p>
+Vím,
+že mi něco vadí.
+</p>
+
+<p class="highlight">
+Přesto to někdy
+nechám pokračovat.
+</p>
+
+<p class="status">
+BOUNDARY WARNING
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 006
+</p>
+
+<h2>
+FIX WHAT IS BROKEN
+</h2>
+
+<p>
+Pořád opravovat.
+</p>
+
+<p>
+Pořád zachraňovat.
+</p>
+
+<p class="highlight">
+Jenže některé věci
+už nepotřebují další opravu.
+
+Potřebují konec.
+</p>
+
+<p class="status">
+REPAIR LOOP DETECTED
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 007
+</p>
+
+<h2>
+EXTERNAL VALIDATION
+</h2>
+
+<p>
+Vím,
+co chci.
+</p>
+
+<p class="highlight">
+Ale stejně čekám,
+až mi někdo potvrdí,
+že je to správně.
+</p>
+
+<p class="status">
+WAITING FOR APPROVAL...
+</p>
+
+</article>
+
+
+<article class="bug">
+
+<p class="number">
+BUG 008
+</p>
+
+<h2>
+FEAR OF FIRST STEP
+</h2>
+
+<p>
+Čekám na jistotu.
+</p>
+
+<p class="highlight">
+Jenže jistota někdy přijde
+až potom,
+co se konečně pohnu.
+</p>
+
+<p class="status">
+ACTION REQUIRED
+</p>
+
+</article>
+
+
+</section>
+
+
+<section class="transition">
+
+<p class="transition-title">
+NEXT SYSTEM MODULE_
+</p>
+
+<h2>
+🔧 SYSTEM REPAIR
+</h2>
+
+<p>
+Najít BUG je jedna věc.
+</p>
+
+<p>
+Teď přichází otázka:
+</p>
+
+<p class="highlight">
+Co s ním udělám?
+</p>
+
+<a class="btn primary" href="repair.html">
+START SYSTEM REPAIR →
+</a>
+
+</section>
+
+
+<footer class="footer">
+
+<p class="red">
+8 BUGS DETECTED
+</p>
+
+<p>
+NO PERFECT SYSTEM FOUND.
+</p>
+
+<a class="btn" href="features.html">
+← BACK TO NEW FEATURES
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</footer>
+
+
+</main>
+
+</body>
+</html>
