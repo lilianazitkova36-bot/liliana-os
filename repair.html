@@ -14,7 +14,7 @@
   --muted:#919a94;
   --green:#68ff91;
   --blue:#61d8ff;
-  --line:#253029;
+  --line:#253039;
 }
 
 *{
@@ -135,6 +135,7 @@ h1{
 }
 
 .repair{
+  display:block;
   padding:22px 17px;
   border:1px solid var(--line);
   border-radius:7px;
@@ -145,6 +146,9 @@ h1{
       #101519,
       #0b0e0c
     );
+
+  color:inherit;
+  text-decoration:none;
 }
 
 .number{
@@ -250,7 +254,6 @@ h1{
 </style>
 </head>
 
-
 <body>
 
 <main class="wrap">
@@ -266,7 +269,6 @@ SYSTEM ONLINE ●
 </span>
 
 </header>
-
 
 <section class="hero">
 
@@ -307,7 +309,6 @@ které mi už neslouží.
 </strong>
 </p>
 
-
 <div class="repair-status">
 
 <div class="repair-title">
@@ -327,11 +328,9 @@ REPAIR STATUS:
 
 </section>
 
-
 <section class="feed">
 
-
-<article class="repair">
+<a class="repair" href="repair-001.html">
 
 <p class="number">
 REPAIR 001
@@ -359,10 +358,9 @@ Potom řešení.
 PAUSE MODE ENABLED ✓
 </p>
 
-</article>
+</a>
 
-
-<article class="repair">
+<a class="repair" href="repair-002.html">
 
 <p class="number">
 REPAIR 002
@@ -389,10 +387,9 @@ FAKT ≠ SCÉNÁŘ
 REALITY CHECK COMPLETE ✓
 </p>
 
-</article>
+</a>
 
-
-<article class="repair">
+<a class="repair" href="repair-003.html">
 
 <p class="number">
 REPAIR 003
@@ -417,8 +414,7 @@ Je taky celá věta.
 BOUNDARY RESTORED ✓
 </p>
 
-</article>
-
+</a>
 
 <article class="repair">
 
@@ -450,7 +446,6 @@ UNAUTHORIZED REPAIR CANCELLED ✓
 </p>
 
 </article>
-
 
 <article class="repair">
 
@@ -489,7 +484,6 @@ HELP REQUEST ENABLED ✓
 
 </article>
 
-
 <article class="repair">
 
 <p class="number">
@@ -519,7 +513,6 @@ MOTION RESTORED ✓
 </p>
 
 </article>
-
 
 <article class="repair">
 
@@ -553,7 +546,6 @@ PROCESS CLOSED ✓
 </p>
 
 </article>
-
 
 <article class="repair">
 
@@ -590,9 +582,7 @@ PROGRESS SAVED ✓
 
 </article>
 
-
 </section>
-
 
 <section class="summary">
 
@@ -635,7 +625,6 @@ MAINTENANCE CONTINUES...
 
 </section>
 
-
 <section class="next">
 
 <p class="next-label">
@@ -661,7 +650,6 @@ START CLEAN UP →
 
 </section>
 
-
 <footer class="footer">
 
 <p class="blue">
@@ -679,7 +667,6 @@ SYSTEM REPAIR ACTIVE 🔧
 </footer>
 
 </main>
-
 
 <script>
 
@@ -713,7 +700,6 @@ const timer =
   },25);
 
 </script>
-
 
 </body>
 </html>
