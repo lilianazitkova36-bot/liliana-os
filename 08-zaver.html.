@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>08 / Závěr | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --line:#253029;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #142019 0,
+      #080a09 34%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:22px 18px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.green,
+.tag{
+  color:var(--green);
+}
+
+.hero{
+  padding:70px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(42px,14vw,70px);
+  line-height:.95;
+  letter-spacing:-.06em;
+  margin:14px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:40px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--green);
+  padding:4px 0 4px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.status-box{
+  border:1px solid var(--green);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:35px 0;
+}
+
+.status-row{
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  padding:10px 0;
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+}
+
+.status-row:last-child{
+  border-bottom:0;
+}
+
+.command{
+  color:var(--green);
+  font-weight:700;
+  font-size:20px;
+  line-height:1.6;
+  margin:35px 0;
+}
+
+.btn{
+  display:block;
+  border:1px solid var(--green);
+  border-radius:4px;
+  color:var(--green);
+  text-decoration:none;
+  padding:14px 16px;
+  margin-top:12px;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+  font-weight:700;
+}
+
+.footer{
+  text-align:center;
+  color:var(--muted);
+  padding-top:54px;
+  border-top:1px solid var(--line);
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+
+<span>
+LILIANA OS / BOOK 01
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+08 / ZÁVĚR
+</p>
+
+<h1>
+ZÁVĚR
+</h1>
+
+<p class="green">
+END OF VERSION 1.0
+</p>
+
+<p>
+Tak jo.
+
+Došli jsme až sem.
+</p>
+
+</section>
+
+
+<article class="content">
+
+<h2>
+A co jsem teda zjistila?
+</h2>
+
+<p>
+Upřímně?
+</p>
+
+<p>
+Pořád nemám odpověď
+na půlku věcí,
+o kterých jsem psala. 😄
+</p>
+
+<p>
+Nevím přesně,
+jak funguje vesmír.
+</p>
+
+<p>
+Nevím,
+co všechno je náhoda.
+</p>
+
+<p>
+Nevím,
+jestli všechny synchronicity
+něco znamenají.
+</p>
+
+<p>
+Nevím,
+jestli některé věci
+potkáme z nějakého důvodu,
+nebo jim ten důvod
+dáme až zpětně.
+</p>
+
+<p class="quote">
+<strong>
+A víš co?
+
+Už mi vlastně nevadí
+říct:
+
+„Nevím.“
+</strong>
+</p>
+
+
+<h2>
+Možná o to celou dobu šlo
+</h2>
+
+<p>
+Na začátku jsem měla pocit,
+že potřebuju najít odpovědi.
+</p>
+
+<p>
+Na život.
+</p>
+
+<p>
+Na lidi.
+</p>
+
+<p>
+Na vesmír.
+</p>
+
+<p>
+Na manifestaci.
+</p>
+
+<p>
+Na všechno,
+co se mi stalo.
+</p>
+
+<p>
+Jenže čím dál jsem šla,
+tím víc mi docházelo,
+že možná nepotřebuju
+mít na všechno
+jednu dokonalou odpověď.
+</p>
+
+<p class="quote">
+<strong>
+Možná stačí,
+že jsem konečně
+začala klást svoje vlastní otázky.
+</strong>
+</p>
+
+
+<h2>
+Nejsem hotová
+</h2>
+
+<p>
+A ani tahle kniha
+není konečná verze
+toho,
+čemu budu věřit navždy.
+</p>
+
+<p>
+Něco možná časem
+pochopím jinak.
+</p>
+
+<p>
+U něčeho změním názor.
+</p>
+
+<p>
+Něčemu se možná
+za pár let zasměju.
+</p>
+
+<p>
+A něco mi možná
+bude dávat ještě větší smysl
+než dnes.
+</p>
+
+<p>
+Proto tomu říkám:
+</p>
+
+<p class="command">
+VERSION 1.0
+</p>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+FINAL TRUTH.
+</p>
+
+
+<h2>
+AKCE → REAKCE
+</h2>
+
+<p>
+Jestli si z celé téhle knihy
+mám sama odnést jednu věc,
+asi je to právě tohle.
+</p>
+
+<p class="quote">
+<strong>
+AKCE → REAKCE
+</strong>
+</p>
+
+<p>
+Nemusím vědět,
+kam povede celá cesta.
+</p>
+
+<p>
+Nemusím mít
+dokonalý plán.
+</p>
+
+<p>
+Nemusím čekat,
+až budu připravená
+na úplně všechno.
+</p>
+
+<p>
+Někdy stačí
+udělat první krok.
+</p>
+
+<p>
+A potom sledovat,
+co se pohne.
+</p>
+
+
+<h2>
+A co teď?
+</h2>
+
+<p>
+Teď pokračuju.
+</p>
+
+<p>
+Protože systém
+pořád běží.
+</p>
+
+<p>
+Pořád přicházejí
+nové myšlenky.
+</p>
+
+<p>
+Nové chyby.
+</p>
+
+<p>
+Noví lidé.
+</p>
+
+<p>
+Nové otázky.
+</p>
+
+<p>
+A přesně proto
+existují UPDATES.
+</p>
+
+<p class="quote">
+<strong>
+Tahle kniha končí.
+
+LILIANA OS ne.
+</strong>
+</p>
+
+
+<div class="status-box">
+
+<div class="status-row">
+<span>VERSION</span>
+<strong>1.0</strong>
+</div>
+
+<div class="status-row">
+<span>CHAPTERS</span>
+<strong>08 / 08</strong>
+</div>
+
+<div class="status-row">
+<span>QUESTIONS</span>
+<strong>STILL OPEN</strong>
+</div>
+
+<div class="status-row">
+<span>BUGS</span>
+<strong>STILL EXIST</strong>
+</div>
+
+<div class="status-row">
+<span>LEARNING</span>
+<strong>ACTIVE</strong>
+</div>
+
+<div class="status-row">
+<span>SYSTEM</span>
+<strong class="green">ONLINE ●</strong>
+</div>
+
+</div>
+
+
+<h2>
+Takže konec?
+</h2>
+
+<p>
+Ani náhodou. 😄
+</p>
+
+<p>
+Tohle je jen
+první uložená verze.
+</p>
+
+<p class="command">
+THIS IS NOT THE END.
+<br>
+THIS IS VERSION 1.0.
+</p>
+
+<p>
+A kdo ví,
+co budu psát,
+až přijde 2.0.
+</p>
+
+<p class="quote">
+<strong>
+STATUS:
+WORK IN PROGRESS.
+</strong>
+</p>
+
+
+<a class="btn primary" href="updates.html">
+VIEW UPDATES →
+</a>
+
+<a class="btn" href="07-moje-cesta.html">
+← PREVIOUS CHAPTER: MOJE CESTA
+</a>
+
+<a class="btn" href="book.html">
+← BACK TO BOOK
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+VERSION 1.0 COMPLETE ✓
+
+<br><br>
+
+<span class="green">
+LILIANA OS: ONLINE ●
+</span>
+
+<br><br>
+
+CHECKING FOR UPDATES...
+
+</footer>
+
+</main>
+
+</body>
+</html>
