@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUG 008 | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#302525;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #241313 0,
+      #080a09 36%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.red{
+  color:var(--red);
+}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(36px,12vw,64px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--red);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0d0b0b;
+}
+
+.check-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+}
+
+.status{
+  color:var(--red);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.next-module{
+  margin:45px 0 30px;
+  padding:22px 17px;
+  border:1px solid var(--green);
+  border-radius:7px;
+  background:#0b0e0c;
+}
+
+.next-label{
+  color:var(--green);
+  font-size:11px;
+  letter-spacing:.09em;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  margin-top:12px;
+  border:1px solid var(--green);
+  border-radius:5px;
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+
+<header class="top">
+
+<span>
+LILIANA OS / BUG 008
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+BUG 008 / ACTION REQUIRED
+</p>
+
+<h1>
+UDĚLÁM TO,<br>
+AŽ SI BUDU JISTÁ
+</h1>
+
+<p class="red">
+WAITING FOR CERTAINTY...
+</p>
+
+<p>
+Super plán.
+</p>
+
+<p>
+Menší problém:
+</p>
+
+<p>
+<strong>
+Úplná jistota
+většinou nepřijde. 😄
+</strong>
+</p>
+
+</section>
+
+
+<article class="content">
+
+
+<h2>
+Ještě chvíli počkám
+</h2>
+
+<p>
+Až budu připravená.
+</p>
+
+<p>
+Až budu vědět víc.
+</p>
+
+<p>
+Až budu mít lepší podmínky.
+</p>
+
+<p>
+Až budu mít jistotu,
+že to dopadne dobře.
+</p>
+
+<p>
+Až...
+</p>
+
+<p class="quote">
+<strong>
+...až najednou zjistím,
+že pořád stojím
+na stejném místě.
+</strong>
+</p>
+
+
+<h2>
+Jistota zní strašně bezpečně
+</h2>
+
+<p>
+Kdyby mi někdo
+mohl před každým rozhodnutím
+vytisknout papír:
+</p>
+
+<p class="command">
+VÝSLEDEK:
+GARANTOVANĚ DOBRÝ ✓
+</p>
+
+<p>
+tak by se rozhodovalo krásně. 😄
+</p>
+
+<p>
+Jenže život
+mi takový potvrzení
+nějak odmítá vydávat.
+</p>
+
+<p>
+Takže někdy
+mám na výběr:
+</p>
+
+<p>
+neudělat nic,
+dokud nebudu mít jistotu...
+</p>
+
+<p>
+nebo začít s tím,
+co vím právě teď.
+</p>
+
+
+<div class="log">
+
+<strong>
+WAITING LOOP_
+</strong>
+
+<p>
+Něco chci.
+</p>
+
+<p>↓</p>
+
+<p>
+Mám udělat první krok.
+</p>
+
+<p>↓</p>
+
+<p>
+Nemám jistotu.
+</p>
+
+<p>↓</p>
+
+<p>
+Počkám.
+</p>
+
+<p>↓</p>
+
+<p>
+Pořád nemám jistotu.
+</p>
+
+<p>↓</p>
+
+<p>
+Počkám dál.
+</p>
+
+<p>↓</p>
+
+<p>
+NOTHING MOVES.
+</p>
+
+</div>
+
+
+<h2>
+Jenže moje cesta fungovala úplně jinak
+</h2>
+
+<p>
+Když se podívám zpátky
+na věci,
+které mě někam opravdu dostaly,
+většinou jsem předem
+neviděla celý plán.
+</p>
+
+<p>
+Viděla jsem maximálně
+další krok.
+</p>
+
+<p>
+Někdy ani ten ne. 😄
+</p>
+
+<p>
+Ale něco jsem udělala.
+</p>
+
+<p>
+A pak přišla reakce.
+</p>
+
+<p>
+Na tu jsem zareagovala.
+</p>
+
+<p>
+A něco dalšího
+se otevřelo.
+</p>
+
+<p class="quote">
+<strong>
+AKCE → REAKCE
+</strong>
+</p>
+
+<p>
+Tohle se mi
+v mém vlastním životě
+vrací pořád.
+</p>
+
+
+<h2>
+První krok nemusí být obrovský
+</h2>
+
+<p>
+Tohle je další věc,
+kterou si občas
+komplikuju sama.
+</p>
+
+<p>
+Když si představím
+celý problém najednou,
+vypadá obrovsky.
+</p>
+
+<p>
+Takže se mi
+do něj nechce vůbec.
+</p>
+
+<p>
+Ale první krok
+nemusí vyřešit celý život.
+</p>
+
+<p class="quote">
+<strong>
+První krok má jen
+pohnout systémem.
+</strong>
+</p>
+
+<p>
+Jeden telefon.
+</p>
+
+<p>
+Jedna zpráva.
+</p>
+
+<p>
+Jedno rozhodnutí.
+</p>
+
+<p>
+Jedno NE.
+</p>
+
+<p>
+Jedno:
+</p>
+
+<p class="command">
+„DOBŘE.
+
+TAK TO ZKUSÍM.“
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+ACTION CHECK_
+</div>
+
+<p>
+Na co přesně čekám?
+</p>
+
+<p>
+Je informace,
+která mi opravdu chybí?
+</p>
+
+<p>
+Nebo čekám
+na pocit stoprocentní jistoty?
+</p>
+
+<p>
+Co je nejmenší krok,
+který můžu udělat dnes?
+</p>
+
+<p>
+Je ten krok vratný?
+</p>
+
+<p>
+Co se dozvím,
+když ho udělám?
+</p>
+
+</div>
+
+
+<h2>
+Ale někdy je správně počkat
+</h2>
+
+<p>
+A zase.
+</p>
+
+<p>
+Nechci z toho udělat:
+</p>
+
+<p class="command">
+„NEPŘEMÝŠLEJ
+A VŽDYCKY DO TOHO SKOČ.“
+</p>
+
+<p>
+To by byla dobrá cesta
+do dalšího BUGu. 😄
+</p>
+
+<p>
+Někdy potřebuju informace.
+</p>
+
+<p>
+Někdy potřebuju čas.
+</p>
+
+<p>
+Někdy je lepší
+nedělat nic.
+</p>
+
+<p>
+Rozdíl je pro mě v tom,
+jestli opravdu čekám
+na něco konkrétního...
+</p>
+
+<p>
+nebo jen na moment,
+kdy už se nebudu vůbec bát.
+</p>
+
+<p class="quote">
+<strong>
+Strach nemusí zmizet,
+abych mohla udělat
+rozumný krok.
+</strong>
+</p>
+
+
+<h2>
+Co když to nevyjde?
+</h2>
+
+<p>
+No tak to nevyjde.
+</p>
+
+<p>
+A potom budu mít
+novou informaci.
+</p>
+
+<p>
+Někdy se posun
+neukáže tím,
+že všechno vyšlo.
+</p>
+
+<p>
+Někdy se ukáže tím,
+že konečně vím:
+</p>
+
+<p class="quote">
+<strong>
+„Dobře.
+
+Tudy ne.“
+</strong>
+</p>
+
+<p>
+A i to je pohyb.
+</p>
+
+
+<h2>
+Nový program
+</h2>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+„UDĚLÁM TO,
+AŽ SI BUDU JISTÁ.“
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="command">
+„MÁM DOST INFORMACÍ
+NA JEDEN DALŠÍ KROK?“
+</p>
+
+<p>
+Pokud jo,
+můžu ho udělat.
+</p>
+
+<p>
+A potom se podívám,
+co přijde.
+</p>
+
+<p class="quote">
+<strong>
+Nemusím vidět celou cestu.
+
+Stačí rozhýbat
+první kolečko.
+</strong>
+</p>
+
+
+<p class="status">
+BUG IDENTIFIED ✓
+
+<br><br>
+
+WAITING MODE:
+DISABLED
+</p>
+
+
+<section class="next-module">
+
+<p class="next-label">
+BUG SERIES COMPLETE_
+</p>
+
+<h2>
+8 / 8 BUGS LOGGED
+</h2>
+
+<p>
+Tak dobře.
+</p>
+
+<p>
+Víme,
+co nám v systému
+dělá bordel.
+</p>
+
+<p>
+Teď přijde lepší otázka:
+</p>
+
+<p>
+<strong>
+Co s tím?
+</strong>
+</p>
+
+<a class="btn primary" href="repair.html">
+🔧 START SYSTEM REPAIR →
+</a>
+
+</section>
+
+
+<a class="btn" href="bug-007.html">
+← PREVIOUS BUG: POTŘEBUJU POTVRZENÍ
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+BUG 008 LOGGED ✓
+
+<br><br>
+
+<span class="red">
+8 / 8 BUGS DETECTED.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL RUNNING ●
+</span>
+
+</footer>
+
+
+</main>
+
+</body>
+</html>
