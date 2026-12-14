@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>LILIANA OS 1.0 | Duchovní cesta</title>
+
+<style>
+:root{
+  --bg:#080a09;
+  --card:#0e1210;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --line:#253029;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #142019 0,
+      #080a09 34%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.65;
+}
+
+.wrap{
+  width:min(100%,680px);
+  margin:auto;
+  padding:22px 18px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.hero{
+  min-height:82svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:35px 0;
+}
+
+.version{
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.1em;
+}
+
+h1{
+  font-size:clamp(43px,14vw,74px);
+  line-height:.92;
+  letter-spacing:-.065em;
+  margin:15px 0 25px;
+}
+
+h2{
+  font-size:27px;
+  line-height:1.2;
+  margin:0 0 16px;
+}
+
+h3{
+  font-size:21px;
+  line-height:1.3;
+  margin:8px 0 12px;
+}
+
+.lead{
+  font-size:19px;
+}
+
+.muted{
+  color:var(--muted);
+}
+
+.quote{
+  border-left:2px solid var(--green);
+  padding:3px 0 3px 17px;
+  margin:28px 0;
+  font-size:19px;
+}
+
+.actions{
+  display:grid;
+  gap:10px;
+  margin-top:28px;
+}
+
+.btn{
+  display:block;
+  border:1px solid var(--green);
+  border-radius:4px;
+  padding:14px 16px;
+  min-height:50px;
+  color:var(--green);
+  text-decoration:none;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+  font-weight:700;
+}
+
+.section{
+  padding:55px 0;
+  border-top:1px solid var(--line);
+}
+
+.section-label{
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+.chapter-list{
+  display:grid;
+  gap:14px;
+  margin-top:28px;
+}
+
+.chapter{
+  display:block;
+  padding:22px 18px;
+  border:1px solid var(--line);
+  border-radius:7px;
+  background:
+    linear-gradient(
+      180deg,
+      #101512,
+      #0b0e0c
+    );
+  color:var(--text);
+  text-decoration:none;
+}
+
+.chapter-number{
+  color:var(--green);
+  font-size:11px;
+  letter-spacing:.1em;
+}
+
+.chapter-status{
+  color:var(--green);
+  font-size:12px;
+  margin-top:18px;
+}
+
+.open{
+  color:var(--green);
+  font-weight:700;
+  margin-top:16px;
+}
+
+.status-box{
+  border:1px solid var(--green);
+  border-radius:7px;
+  padding:18px;
+  margin-top:25px;
+}
+
+.status-row{
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  padding:9px 0;
+  border-bottom:1px solid var(--line);
+  font-size:13px;
+}
+
+.status-row:last-child{
+  border-bottom:0;
+}
+
+.footer{
+  text-align:center;
+  color:var(--muted);
+  padding-top:55px;
+}
+
+@media(min-width:580px){
+
+  .chapter-list{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .actions{
+    grid-template-columns:repeat(3,1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+<span>LILIANA OS / BOOK 01</span>
+<span class="green">SYSTEM ONLINE ●</span>
+</header>
+
+
+<section class="hero">
+
+<p class="version">
+VERSION 1.0
+</p>
+
+<h1>
+DUCHOVNÍ<br>
+CESTA
+</h1>
+
+<p class="lead">
+První verze mého systému.
+</p>
+
+<p>
+Neber to jako návod na život.
+</p>
+
+<p>
+Neber to ani jako pravdu,
+které musíš věřit.
+</p>
+
+<p class="quote">
+Je to záznam toho,
+co jsem začala vidět jinak
+ve chvíli, kdy jsem se začala ptát
+na věci, které mi předtím
+připadaly samozřejmé.
+</p>
+
+<p class="green">
+BOOK STATUS: AVAILABLE ●
+</p>
+
+<nav class="actions">
+
+<a class="btn primary" href="01-probuzeni.html">
+START READING →
+</a>
+
+<a class="btn" href="#chapters">
+SELECT CHAPTER ↓
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</nav>
+
+</section>
+
+
+<section class="section" id="chapters">
+
+<p class="section-label">
+SELECT CHAPTER_
+</p>
+
+<h2>
+LILIANA OS 1.0
+</h2>
+
+<p class="muted">
+8 kapitol / jedna verze cesty
+</p>
+
+<div class="chapter-list">
+
+
+<a class="chapter" href="01-probuzeni.html">
+
+<p class="chapter-number">
+01 / PROBUZENÍ
+</p>
+
+<h3>
+Když začneš vidět věci,
+které jsi předtím neřešil.
+</h3>
+
+<p>
+První otázky.
+První pochybnosti.
+První pocit, že realita možná není tak jednoduchá,
+jak vypadala.
+</p>
+
+<p class="chapter-status">
+AWAKENING SEQUENCE
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="02-realita-vesmir.html">
+
+<p class="chapter-number">
+02 / REALITA &amp; VESMÍR
+</p>
+
+<h3>
+Co vlastně považujeme za realitu?
+</h3>
+
+<p>
+Co víme.
+Co si myslíme, že víme.
+A kolik toho možná ještě nechápeme.
+</p>
+
+<p class="chapter-status">
+REALITY CHECK
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="03-chaos-mezi-lidmi.html">
+
+<p class="chapter-number">
+03 / CHAOS MEZI LIDMI
+</p>
+
+<h3>
+Human system detected.
+</h3>
+
+<p>
+Proč si dokážeme navzájem komplikovat život,
+i když často hledáme podobné věci.
+</p>
+
+<p class="chapter-status">
+HUMAN SYSTEM DETECTED
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="04-ritualy.html">
+
+<p class="chapter-number">
+04 / RITUÁLY
+</p>
+
+<h3>
+Co děláme a proč to děláme.
+</h3>
+
+<p>
+Kdy nám rituál pomáhá
+a kdy už mu přenecháváme příliš velkou moc.
+</p>
+
+<p class="chapter-status">
+ROUTINE ANALYSIS
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="05-manifestace.html">
+
+<p class="chapter-number">
+05 / MANIFESTACE
+</p>
+
+<h3>
+Od přání k vytvoření změny.
+</h3>
+
+<p>
+Myšlenka.
+Záměr.
+Rozhodnutí.
+Akce.
+A prostor pro to, čemu ještě nerozumíme.
+</p>
+
+<p class="chapter-status">
+CREATE MODE
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="06-duchovno-za-0-kc.html">
+
+<p class="chapter-number">
+06 / DUCHOVNO ZA 0 KČ
+</p>
+
+<h3>
+Cesta k sobě nemusí začínat nákupem.
+</h3>
+
+<p>
+Co můžeš zkoumat,
+pozorovat a dělat
+bez dalšího produktu,
+kurzu nebo pomůcky.
+</p>
+
+<p class="chapter-status">
+PRICE: 0 CZK
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="07-moje-cesta.html">
+
+<p class="chapter-number">
+07 / MOJE CESTA
+</p>
+
+<h3>
+Personal log.
+</h3>
+
+<p>
+Ne teorie.
+Moje zkušenost,
+moje otázky,
+moje chyby
+a moje změny.
+</p>
+
+<p class="chapter-status">
+PERSONAL LOG
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+<a class="chapter" href="08-zaver.html">
+
+<p class="chapter-number">
+08 / ZÁVĚR
+</p>
+
+<h3>
+Možná nemusíme najít všechny odpovědi.
+</h3>
+
+<p>
+Možná je důležitější,
+že jsme vůbec začali klást otázky.
+</p>
+
+<p class="chapter-status">
+END OF VERSION 1.0
+</p>
+
+<div class="open">
+OPEN CHAPTER →
+</div>
+
+</a>
+
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<p class="section-label">
+ABOUT VERSION 1.0
+</p>
+
+<h2>
+Tahle kniha není finální verze mě.
+</h2>
+
+<p>
+Je to snapshot.
+</p>
+
+<p>
+Záznam jednoho období,
+jednoho pohledu
+a jedné verze člověka,
+který se snaží pochopit,
+co se kolem něj
+a uvnitř něj vlastně děje.
+</p>
+
+<p>
+Některé věci možná časem změním.
+</p>
+
+<p>
+Některé opustím.
+</p>
+
+<p>
+Jiné pochopím úplně jinak.
+</p>
+
+<p class="quote">
+A právě proto existují
+<strong>UPDATES.</strong>
+</p>
+
+<a class="btn" href="updates.html">
+VIEW UPDATES →
+</a>
+
+</section>
+
+
+<section class="section">
+
+<p class="section-label">
+BOOK STATUS
+</p>
+
+<div class="status-box">
+
+<div class="status-row">
+<span>CHAPTERS</span>
+<strong>08</strong>
+</div>
+
+<div class="status-row">
+<span>VERSION</span>
+<strong>1.0</strong>
+</div>
+
+<div class="status-row">
+<span>STATUS</span>
+<strong class="green">AVAILABLE ●</strong>
+</div>
+
+<div class="status-row">
+<span>FINAL TRUTH</span>
+<strong>NOT FOUND</strong>
+</div>
+
+<div class="status-row">
+<span>LEARNING</span>
+<strong>ACTIVE</strong>
+</div>
+
+</div>
+
+<h2 style="margin-top:30px">
+THIS IS NOT THE FINAL VERSION.
+</h2>
+
+<a class="btn primary" href="01-probuzeni.html">
+START WITH CHAPTER 01 →
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO LILIANA OS
+</a>
+
+</section>
+
+
+<footer class="footer">
+
+END OF BOOK MENU_
+
+<br>
+
+<span class="green">
+VERSION 1.0 ●
+</span>
+
+<br><br>
+
+The system is still learning.
+
+</footer>
+
+</main>
+
+</body>
+</html>
