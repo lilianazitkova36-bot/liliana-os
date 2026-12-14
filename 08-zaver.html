@@ -129,6 +129,56 @@ h2{
   margin:35px 0;
 }
 
+.loading-box{
+  margin:45px 0 30px;
+  padding:22px 18px;
+  border:1px solid var(--line);
+  border-radius:7px;
+  background:#0b0e0c;
+}
+
+.loading-title{
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.09em;
+  margin-bottom:18px;
+}
+
+.loading-track{
+  width:100%;
+  height:9px;
+  border:1px solid var(--green);
+  overflow:hidden;
+}
+
+.loading-bar{
+  width:0;
+  height:100%;
+  background:var(--green);
+}
+
+.loading-percent{
+  color:var(--green);
+  margin-top:12px;
+  font-size:13px;
+}
+
+.loading-result{
+  color:var(--muted);
+  margin-top:14px;
+  font-size:12px;
+}
+
+.blink{
+  animation:blink 1s step-end infinite;
+}
+
+@keyframes blink{
+  50%{
+    opacity:.25;
+  }
+}
+
 .btn{
   display:block;
   border:1px solid var(--green);
@@ -154,6 +204,7 @@ h2{
 
 </style>
 </head>
+
 
 <body>
 
@@ -188,7 +239,9 @@ END OF VERSION 1.0
 
 <p>
 Tak jo.
+</p>
 
+<p>
 Došli jsme až sem.
 </p>
 
@@ -239,8 +292,11 @@ dáme až zpětně.
 <strong>
 A víš co?
 
-Už mi vlastně nevadí
-říct:
+<br><br>
+
+Už mi vlastně nevadí říct:
+
+<br><br>
 
 „Nevím.“
 </strong>
@@ -288,8 +344,8 @@ jednu dokonalou odpověď.
 <p class="quote">
 <strong>
 Možná stačí,
-že jsem konečně
-začala klást svoje vlastní otázky.
+že jsem konečně začala
+klást svoje vlastní otázky.
 </strong>
 </p>
 
@@ -394,8 +450,7 @@ Teď pokračuju.
 </p>
 
 <p>
-Protože systém
-pořád běží.
+Protože systém pořád běží.
 </p>
 
 <p>
@@ -423,6 +478,8 @@ existují UPDATES.
 <p class="quote">
 <strong>
 Tahle kniha končí.
+
+<br><br>
 
 LILIANA OS ne.
 </strong>
@@ -497,6 +554,27 @@ WORK IN PROGRESS.
 </p>
 
 
+<div class="loading-box">
+
+<div class="loading-title">
+CHECKING FOR UPDATES...
+</div>
+
+<div class="loading-track">
+<div class="loading-bar" id="loadingBar"></div>
+</div>
+
+<div class="loading-percent">
+<span id="loadPercent">0</span>%
+</div>
+
+<div class="loading-result blink" id="loadResult">
+SYSTEM SCAN IN PROGRESS...
+</div>
+
+</div>
+
+
 <a class="btn primary" href="updates.html">
 VIEW UPDATES →
 </a>
@@ -528,11 +606,48 @@ LILIANA OS: ONLINE ●
 
 <br><br>
 
-CHECKING FOR UPDATES...
+SYSTEM READY.
 
 </footer>
 
 </main>
+
+
+<script>
+
+const percent = document.getElementById("loadPercent");
+const result = document.getElementById("loadResult");
+const bar = document.getElementById("loadingBar");
+
+let progress = 0;
+
+const loader = setInterval(function(){
+
+  progress += 1;
+
+  if(progress > 100){
+    progress = 100;
+  }
+
+  percent.textContent = progress;
+  bar.style.width = progress + "%";
+
+  if(progress >= 100){
+
+    clearInterval(loader);
+
+    result.textContent =
+      "UPDATE CHANNEL READY ●";
+
+    result.style.color = "#68ff91";
+
+    result.classList.remove("blink");
+
+  }
+
+}, 30);
+
+</script>
 
 </body>
 </html>
