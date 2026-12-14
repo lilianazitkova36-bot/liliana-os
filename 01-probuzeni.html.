@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>01 / Probuzení | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --line:#253029;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #142019 0,
+      #080a09 34%
+    );
+
+  color:var(--text);
+
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:22px 18px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.green,
+.tag{
+  color:var(--green);
+}
+
+.hero{
+  padding:70px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(42px,14vw,70px);
+  line-height:.95;
+  letter-spacing:-.06em;
+  margin:14px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:0 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--green);
+  padding:4px 0 4px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.check{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      #101512,
+      #0b0e0c
+    );
+}
+
+.check strong{
+  display:block;
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.08em;
+  margin-bottom:14px;
+}
+
+.status{
+  color:var(--green);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:block;
+  border:1px solid var(--green);
+  border-radius:4px;
+  color:var(--green);
+  text-decoration:none;
+  padding:14px 16px;
+  margin-top:12px;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+  font-weight:700;
+}
+
+.footer{
+  text-align:center;
+  color:var(--muted);
+  padding-top:54px;
+  border-top:1px solid var(--line);
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+
+<span>
+LILIANA OS / BOOK 01
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+01 / PROBUZENÍ
+</p>
+
+<h1>
+PROBUZENÍ
+</h1>
+
+<p class="green">
+AWAKENING SEQUENCE...
+</p>
+
+<p>
+Něco se změnilo.
+
+Možná ne venku.
+
+Možná jen v tom,
+jak se díváš.
+</p>
+
+</section>
+
+
+<article class="content">
+
+<h2>
+Když začneš pokládat otázky
+</h2>
+
+<p>
+Probuzení pro mě není moment,
+kdy člověk najednou zná pravdu o všem.
+</p>
+
+<p>
+Je to spíš chvíle,
+kdy věci, které dřív přijímal automaticky,
+začne poprvé opravdu zkoumat.
+</p>
+
+
+<p class="quote">
+
+<strong>
+
+Proč žiju právě takhle?
+
+<br><br>
+
+Čemu vlastně věřím?
+
+<br><br>
+
+A kolik z toho
+jsem si vybrala sama?
+
+</strong>
+
+</p>
+
+
+<p>
+Najednou si všímáš vlastních myšlenek,
+lidí kolem sebe,
+opakujících se vzorců
+a věcí, které ti předtím
+připadaly normální.
+</p>
+
+<p>
+A čím víc se ptáš,
+tím víc zjišťuješ,
+kolik odpovědí ještě nemáš.
+</p>
+
+
+<h2>
+Nemusíš všechno pochopit
+</h2>
+
+<p>
+Tohle není soutěž v tom,
+kdo je víc „probuzený“.
+</p>
+
+<p>
+Nemusíš věřit každé duchovní myšlence.
+</p>
+
+<p>
+Nemusíš přijmout každý názor,
+teorii ani vysvětlení.
+</p>
+
+<p>
+Můžeš pochybovat.
+</p>
+
+<p>
+Můžeš změnit názor.
+</p>
+
+<p>
+Můžeš říct:
+<strong>„Nevím.“</strong>
+</p>
+
+
+<div class="check">
+
+<strong>
+SYSTEM CHECK_
+</strong>
+
+<p>
+Co dnes považuju za samozřejmost
+jen proto,
+že jsem to nikdy nezpochybnila?
+</p>
+
+<p>
+Které názory jsou opravdu moje
+a které jsem pouze převzala?
+</p>
+
+<p>
+Co si chci ověřit sama?
+</p>
+
+</div>
+
+
+<h2>
+Začátek není odpověď
+</h2>
+
+<p>
+Možná probuzení nezačíná tím,
+že něco víš.
+</p>
+
+<p>
+Možná začíná přesně opačně.
+</p>
+
+
+<p class="quote">
+
+<strong>
+Ve chvíli,
+kdy si dovolíš připustit,
+že možná nevíš.
+</strong>
+
+</p>
+
+
+<p>
+A odtud může začít
+vlastní hledání.
+</p>
+
+
+<p class="status">
+AWAKENING SEQUENCE COMPLETE ✓
+</p>
+
+
+<a class="btn primary" href="02-realita-vesmir.html">
+NEXT: REALITA &amp; VESMÍR →
+</a>
+
+<a class="btn" href="book.html">
+← BACK TO BOOK
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+CHAPTER 01 COMPLETE ✓
+
+<br>
+
+<span class="green">
+SYSTEM LEARNING: ACTIVE ●
+</span>
+
+</footer>
+
+</main>
+
+</body>
+</html>
