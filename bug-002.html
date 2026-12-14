@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUG 002 | LILIANA OS</title>
+
+<style>
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#302525;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #241313 0,
+      #080a09 36%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{color:var(--green)}
+.red{color:var(--red)}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(36px,12vw,64px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--red);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0d0b0b;
+}
+
+.check-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+}
+
+.status{
+  color:var(--red);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  margin-top:12px;
+  border:1px solid var(--green);
+  border-radius:5px;
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+<span>LILIANA OS / BUG 002</span>
+<span class="green">SYSTEM ONLINE ●</span>
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+BUG 002 / CPU OVERLOAD
+</p>
+
+<h1>
+48 SCÉNÁŘŮ<br>
+ZA MINUTU
+</h1>
+
+<p class="red">
+OVERTHINKING DETECTED...
+</p>
+
+<p>
+Stačí někdy úplná blbost.
+</p>
+
+<p>
+Jedna zpráva.
+
+Jedna věta.
+
+Nebo právě žádná zpráva.
+</p>
+
+<p>
+A moje hlava už jede. 😄
+</p>
+
+</section>
+
+
+<article class="content">
+
+<h2>
+Začínáme nenápadně
+</h2>
+
+<p>
+Někdo chvíli neodepíše.
+</p>
+
+<p>
+Normální člověk si možná řekne:
+</p>
+
+<p class="quote">
+<strong>
+„Asi něco dělá.“
+</strong>
+</p>
+
+<p>
+Moje hlava ale občas odpoví:
+</p>
+
+<p class="quote">
+<strong>
+„Výborně.
+
+Pojďme vymyslet
+48 různých vysvětlení.“
+</strong>
+</p>
+
+<p>
+Je naštvanej?
+</p>
+
+<p>
+Řekla jsem něco blbě?
+</p>
+
+<p>
+Už ho štvu?
+</p>
+
+<p>
+Něco se stalo?
+</p>
+
+<p>
+Proč napsal tečku?
+</p>
+
+<p>
+Proč nenapsal tečku?
+</p>
+
+<p>
+😂
+</p>
+
+<p>
+A přitom třeba
+jenom řídí auto.
+</p>
+
+
+<div class="log">
+
+<strong>
+BACKGROUND PROCESS_
+</strong>
+
+<p>
+REALITA:
+</p>
+
+<p>
+Neodepsal.
+</p>
+
+<p>↓</p>
+
+<p>
+MOJE HLAVA:
+</p>
+
+<p>
+Vytvoř 48 teorií.
+</p>
+
+<p>↓</p>
+
+<p>
+Vyber tu nejhorší.
+</p>
+
+<p>↓</p>
+
+<p>
+Začni ji prožívat,
+jako kdyby už byla pravda.
+</p>
+
+<p>↓</p>
+
+<p>
+CPU OVERLOAD.
+</p>
+
+</div>
+
+
+<h2>
+Nejhorší je, že to působí skutečně
+</h2>
+
+<p>
+Tohle je na přemýšlení
+asi největší past.
+</p>
+
+<p>
+Čím déle něco
+rozebírám v hlavě,
+tím reálnější mi to začne připadat.
+</p>
+
+<p>
+Přitom se realita
+vůbec nemusela změnit.
+</p>
+
+<p>
+Změnil se jen příběh,
+který jsem kolem ní
+stihla postavit.
+</p>
+
+<p class="quote">
+<strong>
+Myšlenka může být hlasitá.
+
+To ještě neznamená,
+že je pravdivá.
+</strong>
+</p>
+
+
+<h2>
+A pak začnu reagovat
+na svůj vlastní film
+</h2>
+
+<p>
+Tohle je ta část,
+která mě baví nejmíň. 😄
+</p>
+
+<p>
+Protože už nereaguju
+na to,
+co se skutečně stalo.
+</p>
+
+<p>
+Reaguju na verzi,
+kterou jsem si mezitím
+v hlavě vytvořila.
+</p>
+
+<p>
+Takže můžu být:
+</p>
+
+<p>
+naštvaná,
+</p>
+
+<p>
+vystresovaná,
+</p>
+
+<p>
+uražená,
+</p>
+
+<p>
+nebo připravená
+něco řešit.
+</p>
+
+<p>
+Kvůli situaci,
+která možná
+ani neexistuje.
+</p>
+
+<p class="quote">
+<strong>
+To je docela výkon,
+když se nad tím zamyslím. 😂
+</strong>
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+BUG CHECK_
+</div>
+
+<p>
+Co se opravdu stalo?
+</p>
+
+<p>
+Co přesně vím?
+</p>
+
+<p>
+Co si pouze domýšlím?
+</p>
+
+<p>
+Mám důkaz?
+</p>
+
+<p>
+Nebo mám jen teorii?
+</p>
+
+<p>
+Potřebuju to řešit teď?
+</p>
+
+<p>
+Nebo můžu chvíli počkat,
+jestli realita sama
+dodá chybějící informace?
+</p>
+
+</div>
+
+
+<h2>
+Nechci vypnout přemýšlení
+</h2>
+
+<p>
+Protože přemýšlení
+není nepřítel.
+</p>
+
+<p>
+Někdy mi právě hlava
+pomůže spojit věci,
+kterých bych si jinak
+nevšimla.
+</p>
+
+<p>
+Problém začíná,
+když zapomenu rozlišovat:
+</p>
+
+<p class="command">
+CO VÍM
+</p>
+
+<p>
+a
+</p>
+
+<p class="command">
+CO SI MYSLÍM,
+ŽE VÍM.
+</p>
+
+<p>
+To jsou dvě
+úplně jiné věci.
+</p>
+
+
+<h2>
+Nový pokus
+</h2>
+
+<p>
+Když zjistím,
+že už zase běží
+celovečerní katastrofický film,
+zkouším se vrátit
+na začátek.
+</p>
+
+<p>
+Jedna situace.
+</p>
+
+<p>
+Jeden fakt.
+</p>
+
+<p>
+Bez dalších dvaceti scén.
+</p>
+
+<p class="quote">
+<strong>
+„Dobře.
+
+Co skutečně vím
+právě teď?“
+</strong>
+</p>
+
+<p>
+Možná nic.
+</p>
+
+<p>
+A i to je odpověď.
+</p>
+
+<p>
+Nemusím chybějící informace
+okamžitě vyplnit
+strachem.
+</p>
+
+
+<p class="status">
+BUG IDENTIFIED ✓
+
+<br><br>
+
+CPU LOAD:
+UNDER REVIEW
+</p>
+
+
+<a class="btn primary" href="bug-003.html">
+NEXT BUG: CO NEJHORŠÍHO SE MŮŽE STÁT? →
+</a>
+
+<a class="btn" href="bug-001.html">
+← PREVIOUS BUG: STEJNĚ MĚ OPUSTÍ
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+BUG 002 LOGGED ✓
+
+<br><br>
+
+<span class="red">
+OVERTHINKING MAY RETURN.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL RUNNING ●
+</span>
+
+</footer>
+
+</main>
+
+</body>
+</html>
