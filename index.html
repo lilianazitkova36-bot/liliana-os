@@ -1,15 +1,22 @@
 <!doctype html>
 <html lang="cs">
+
 <head>
+
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<meta
+  name="viewport"
+  content="width=device-width,initial-scale=1,viewport-fit=cover"
+>
+
 <meta name="theme-color" content="#080a09">
 
 <title>LILIANA OS</title>
 
 <style>
 
-:root {
+:root{
   --bg:#080a09;
   --card:#0e1210;
   --text:#f2f5f3;
@@ -18,193 +25,231 @@
   --line:#253029;
 }
 
-* {
+*{
   box-sizing:border-box;
 }
 
-html {
+html{
   scroll-behavior:smooth;
 }
 
-body {
+body{
   margin:0;
+
   background:
     radial-gradient(
       circle at 50% -10%,
       #142019 0,
       #080a09 34%
     );
+
   color:var(--text);
+
   font-family:
     ui-monospace,
     SFMono-Regular,
     Menlo,
     Consolas,
     monospace;
+
   line-height:1.65;
 }
 
-.wrap {
+.wrap{
   width:min(100%,680px);
   margin:auto;
   padding:22px 18px 72px;
 }
 
-.top {
+.top{
   display:flex;
   justify-content:space-between;
   gap:12px;
+
   color:var(--muted);
   font-size:11px;
 }
 
-.online {
+.online,
+.green{
   color:var(--green);
 }
 
-.hero {
+.hero{
   min-height:82svh;
+
   display:flex;
   flex-direction:column;
   justify-content:center;
+
   padding:30px 0;
 }
 
-.terminal {
+.terminal{
   color:var(--green);
   font-size:12px;
   letter-spacing:.08em;
 }
 
-h1 {
+h1{
   font-size:clamp(48px,15vw,78px);
   line-height:.92;
+
   margin:16px 0 22px;
+
   letter-spacing:-.07em;
 }
 
-h2 {
+h2{
   font-size:26px;
   line-height:1.2;
+
   margin:0 0 16px;
 }
 
-h3 {
+h3{
   font-size:18px;
+
   margin:8px 0 10px;
 }
 
-.lead {
+.lead{
   font-size:19px;
 }
 
-.muted {
+.muted{
   color:var(--muted);
 }
 
-.actions {
+.actions{
   display:grid;
   gap:10px;
+
   margin-top:26px;
 }
 
-.btn {
+.btn{
   display:block;
+
   min-height:50px;
+
   border:1px solid var(--green);
-  color:var(--green);
-  padding:14px 16px;
-  text-decoration:none;
   border-radius:4px;
+
+  color:var(--green);
+
+  padding:14px 16px;
+
+  text-decoration:none;
 }
 
-.btn.primary {
+.btn.primary{
   background:var(--green);
   color:#041007;
+
   font-weight:700;
 }
 
-.section {
+.section{
   padding:52px 0;
+
   border-top:1px solid var(--line);
 }
 
-.quote {
+.quote{
   font-size:22px;
   line-height:1.4;
+
   border-left:2px solid var(--green);
+
   padding-left:18px;
   margin:28px 0;
 }
 
-.grid {
+.grid{
   display:grid;
   gap:14px;
 }
 
-.card {
+.card{
   display:block;
+
   border:1px solid var(--line);
+  border-radius:7px;
+
   background:
     linear-gradient(
       180deg,
       #101512,
       #0b0e0c
     );
+
   padding:22px 18px;
-  border-radius:7px;
+
   color:inherit;
   text-decoration:none;
 }
 
-.card .go {
+.card .go{
   color:var(--green);
+
   margin-top:15px;
 }
 
-.status {
+.status{
   border:1px solid var(--green);
+
   padding:20px;
+
   border-radius:7px;
 }
 
-.status div {
+.status div{
   display:flex;
   justify-content:space-between;
+
   gap:12px;
+
   border-bottom:1px solid var(--line);
+
   padding:8px 0;
+
   font-size:13px;
 }
 
-.status div:last-child {
+.status div:last-child{
   border-bottom:0;
 }
 
-.footer {
+.footer{
   text-align:center;
+
   padding-top:55px;
+
   color:var(--muted);
 }
 
-@media(min-width:580px) {
+@media(min-width:580px){
 
-  .grid {
+  .grid{
     grid-template-columns:1fr 1fr;
   }
 
-  .actions {
+  .actions{
     grid-template-columns:repeat(3,1fr);
   }
 
 }
 
 </style>
+
 </head>
+
 
 <body>
 
 <main class="wrap">
+
 
 <header class="top">
 
@@ -240,9 +285,15 @@ Vítej.
 </p>
 
 <p>
-Tohle není návod, jak být dokonalý.<br>
-Tohle je systém, jak začít chápat sebe.
+Tohle není návod,
+jak být dokonalý.
+
+<br>
+
+Tohle je systém,
+jak začít chápat sebe.
 </p>
+
 
 <nav class="actions">
 
@@ -275,14 +326,21 @@ Možná máš pocit,
 </h2>
 
 <p>
-V životě.<br>
-V lidech.<br>
-Ve světě.<br>
+V životě.
+
+<br>
+V lidech.
+
+<br>
+Ve světě.
+
+<br>
 Nebo v tobě.
 </p>
 
 <p class="muted">
-Věci, které ti dřív připadaly normální,
+Věci,
+které ti dřív připadaly normální,
 najednou normální nejsou.
 </p>
 
@@ -315,12 +373,15 @@ BEGIN →
 SYSTEM
 </h2>
 
+
 <div class="grid">
 
 
 <a class="card" href="book.html">
 
-<span>📕</span>
+<span>
+📕
+</span>
 
 <h3>
 LILIANA OS 1.0
@@ -328,6 +389,7 @@ LILIANA OS 1.0
 
 <p>
 Duchovní cesta.
+
 Tady to začalo.
 </p>
 
@@ -340,14 +402,17 @@ OPEN BOOK →
 
 <a class="card" href="updates.html">
 
-<span>📝</span>
+<span>
+📝
+</span>
 
 <h3>
 UPDATES
 </h3>
 
 <p>
-Nové články, zkušenosti
+Nové články,
+zkušenosti
 a změny pohledu.
 </p>
 
@@ -360,7 +425,9 @@ VIEW UPDATES →
 
 <a class="card" href="features.html">
 
-<span>🧠</span>
+<span>
+🧠
+</span>
 
 <h3>
 NEW FEATURES
@@ -380,14 +447,17 @@ DISCOVER →
 
 <a class="card" href="#bugs">
 
-<span>🐞</span>
+<span>
+🐞
+</span>
 
 <h3>
 BUGS
 </h3>
 
 <p>
-Strach, ego
+Strach,
+ego
 a staré vzorce.
 </p>
 
@@ -400,7 +470,9 @@ FIND BUGS →
 
 <a class="card" href="#repair">
 
-<span>🔧</span>
+<span>
+🔧
+</span>
 
 <h3>
 SYSTEM REPAIR
@@ -420,7 +492,9 @@ START REPAIR →
 
 <a class="card" href="#cleanup">
 
-<span>🧹</span>
+<span>
+🧹
+</span>
 
 <h3>
 CLEAN UP
@@ -428,7 +502,9 @@ CLEAN UP
 
 <p>
 Staré myšlenky.
+
 Staré vztahy.
+
 Staré verze sebe.
 </p>
 
@@ -441,7 +517,9 @@ CLEAN SYSTEM →
 
 <a class="card" href="#restart">
 
-<span>🔄</span>
+<span>
+🔄
+</span>
 
 <h3>
 RESTART
@@ -461,7 +539,9 @@ RESTART →
 
 <a class="card" href="#create">
 
-<span>✨</span>
+<span>
+✨
+</span>
 
 <h3>
 CREATE
@@ -469,8 +549,11 @@ CREATE
 
 <p>
 Myšlenka.
+
 Záměr.
+
 Rozhodnutí.
+
 Akce.
 </p>
 
@@ -479,6 +562,7 @@ CREATE →
 </div>
 
 </a>
+
 
 </div>
 
@@ -500,13 +584,20 @@ DUCHOVNÍ CESTA
 </p>
 
 <p>
-01 / Probuzení<br>
-02 / Realita &amp; vesmír<br>
-03 / Chaos mezi lidmi<br>
-04 / Rituály<br>
-05 / Manifestace<br>
-06 / Duchovno za 0 Kč<br>
-07 / Moje cesta<br>
+01 / Probuzení
+<br>
+02 / Realita &amp; vesmír
+<br>
+03 / Chaos mezi lidmi
+<br>
+04 / Rituály
+<br>
+05 / Manifestace
+<br>
+06 / Duchovno za 0 Kč
+<br>
+07 / Moje cesta
+<br>
 08 / Závěr
 </p>
 
@@ -517,21 +608,49 @@ OPEN BOOK →
 </section>
 
 
-<section class="section" href="features.html">
+<section class="section">
 
 <p class="terminal">
-NEW FEATURES_
+UPDATES INSTALLED_
 </p>
 
 <h2>
-Nové věci nainstalovány.
+Systém se pořád mění.
 </h2>
 
 <p>
-Myšlenky, uvědomění
-a nové způsoby,
-jak se dívat na sebe a život.
+Nové články,
+nové pohledy
+a věci,
+které mi došly až později.
 </p>
+
+<a class="btn" href="updates.html">
+VIEW UPDATES →
+</a>
+
+</section>
+
+
+<section class="section">
+
+<p class="terminal">
+NEW FEATURES INSTALLED_
+</p>
+
+<h2>
+Nové funkce systému.
+</h2>
+
+<p>
+Věci,
+které jsem se cestou naučila
+a zkouším používat.
+</p>
+
+<a class="btn" href="features.html">
+VIEW NEW FEATURES →
+</a>
 
 </section>
 
@@ -548,8 +667,11 @@ BUGS
 
 <p>
 Strach.
+
 Ego.
+
 Staré vzorce.
+
 Přehnané přemýšlení.
 </p>
 
@@ -573,7 +695,8 @@ SYSTEM REPAIR
 </h2>
 
 <p>
-Nemusíš se stát někým jiným.
+Nemusíš se stát
+někým jiným.
 </p>
 
 <p>
@@ -595,16 +718,28 @@ CLEAN UP
 </h2>
 
 <p>
-Staré myšlenky.<br>
-Staré vztahy.<br>
-Staré přesvědčení.<br>
+Staré myšlenky.
+
+<br>
+Staré vztahy.
+
+<br>
+Staré přesvědčení.
+
+<br>
 Staré verze sebe.
 </p>
 
 <p class="quote">
+
 DELETE OLD VERSION?
+
 <br>
-<strong>YES.</strong>
+
+<strong>
+YES.
+</strong>
+
 </p>
 
 </section>
@@ -630,9 +765,11 @@ kdy si uvědomíš:
 </p>
 
 <p class="quote">
+
 <strong>
 Takhle už dál žít nechci.
 </strong>
+
 </p>
 
 </section>
@@ -725,7 +862,17 @@ SYSTEM STATUS
 </div>
 
 <div>
+<span>BOOK</span>
+<strong>AVAILABLE</strong>
+</div>
+
+<div>
 <span>UPDATES</span>
+<strong>INSTALLED</strong>
+</div>
+
+<div>
+<span>NEW FEATURES</span>
 <strong>INSTALLED</strong>
 </div>
 
@@ -746,12 +893,15 @@ SYSTEM STATUS
 
 </div>
 
+
 <h2 style="margin-top:30px">
 STATUS: WORK IN PROGRESS
 </h2>
 
 <p>
-Protože člověk není hotový produkt.
+Protože člověk
+není hotový produkt.
+
 A možná ani nikdy nebude.
 </p>
 
@@ -778,7 +928,9 @@ Welcome to LILIANA OS. 🖤
 
 </footer>
 
+
 </main>
 
 </body>
+
 </html>
