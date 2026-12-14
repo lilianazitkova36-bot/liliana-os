@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUG 005 | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#302525;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #241313 0,
+      #080a09 36%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.red{
+  color:var(--red);
+}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(37px,12vw,64px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--red);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0d0b0b;
+}
+
+.check-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+}
+
+.status{
+  color:var(--red);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  margin-top:12px;
+  border:1px solid var(--green);
+  border-radius:5px;
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+
+<header class="top">
+
+<span>
+LILIANA OS / BUG 005
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+BUG 005 / BOUNDARY WARNING
+</p>
+
+<h1>
+VÍM, ŽE<br>
+MI TO VADÍ
+</h1>
+
+<p class="red">
+BOUNDARY BREACH DETECTED...
+</p>
+
+<p>
+A přesto někdy místo:
+</p>
+
+<p>
+<strong>STOP.</strong>
+</p>
+
+<p>
+udělám:
+</p>
+
+<p>
+<strong>
+„Ještě chvíli počkám.“
+</strong>
+</p>
+
+<p>
+Jo.
+
+Výbornej plán. 😄
+</p>
+
+</section>
+
+
+<article class="content">
+
+
+<h2>
+Většinou to přitom vím
+</h2>
+
+<p>
+To je na tom asi nejlepší.
+</p>
+
+<p>
+Není to vždycky tak,
+že bych vůbec netušila,
+že mi něco vadí.
+</p>
+
+<p>
+Často to vím.
+</p>
+
+<p>
+Cítím to.
+</p>
+
+<p>
+Něco mi nesedí.
+</p>
+
+<p>
+Něco se opakuje.
+</p>
+
+<p>
+Něco už překročilo hranici.
+</p>
+
+<p>
+A moje reakce?
+</p>
+
+<p class="quote">
+<strong>
+„Ještě tomu dám čas.“
+</strong>
+</p>
+
+<p>
+A potom další.
+</p>
+
+<p>
+A další.
+</p>
+
+<p>
+A najednou koukám,
+že z malého problému
+je celý seriál. 😄
+</p>
+
+
+<div class="log">
+
+<strong>
+BOUNDARY LOOP_
+</strong>
+
+<p>
+Něco mi vadí.
+</p>
+
+<p>↓</p>
+
+<p>
+Všimnu si toho.
+</p>
+
+<p>↓</p>
+
+<p>
+Nic neřeknu.
+</p>
+
+<p>↓</p>
+
+<p>
+Čekám,
+že se to změní samo.
+</p>
+
+<p>↓</p>
+
+<p>
+Nezmění.
+</p>
+
+<p>↓</p>
+
+<p>
+Jsem čím dál víc nasraná.
+</p>
+
+<p>↓</p>
+
+<p>
+„Jak to,
+že to ten člověk nechápe?“
+</p>
+
+</div>
+
+
+<h2>
+No protože jsem mu to třeba neřekla
+</h2>
+
+<p>
+Tohle někdy bolí přiznat.
+</p>
+
+<p>
+Protože v mojí hlavě
+je hranice úplně jasná.
+</p>
+
+<p>
+Jenže někdo jiný
+do mojí hlavy nevidí.
+</p>
+
+<p>
+A když něco toleruju
+pětkrát,
+desetkrát,
+dvacetkrát...
+</p>
+
+<p>
+tak se nemůžu úplně divit,
+že druhý člověk získá pocit:
+</p>
+
+<p class="quote">
+<strong>
+„Asi je to v pohodě.“
+</strong>
+</p>
+
+<p>
+Přitom není.
+</p>
+
+
+<h2>
+A někdy to řeknu
+</h2>
+
+<p>
+A druhý člověk
+to stejně nerespektuje.
+</p>
+
+<p>
+A to je zase
+úplně jiná situace.
+</p>
+
+<p>
+Protože hranice není:
+</p>
+
+<p class="command">
+„Prosím,
+změň se.“
+</p>
+
+<p>
+Hranice je spíš:
+</p>
+
+<p class="command">
+„KDYŽ SE TOHLE DĚJE,
+JÁ UDĚLÁM TOHLE.“
+</p>
+
+<p>
+Nemůžu ovládat,
+co udělá někdo jiný.
+</p>
+
+<p>
+Můžu rozhodnout,
+co udělám já.
+</p>
+
+<p class="quote">
+<strong>
+Hranice,
+kterou nikdy nepoužiju,
+je spíš přání
+než hranice.
+</strong>
+</p>
+
+
+<h2>
+Proč někdy čekám?
+</h2>
+
+<p>
+Protože doufám.
+</p>
+
+<p>
+Že se to spraví.
+</p>
+
+<p>
+Že to člověku dojde.
+</p>
+
+<p>
+Že to tentokrát
+bude jiné.
+</p>
+
+<p>
+Že ještě jeden pokus
+něco změní.
+</p>
+
+<p>
+A někdy opravdu změní.
+</p>
+
+<p>
+Ale někdy ne.
+</p>
+
+<p>
+A právě tam
+se potřebuju začít ptát:
+</p>
+
+<p class="quote">
+<strong>
+Kolik dalších důkazů
+ještě potřebuju?
+</strong>
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+BOUNDARY CHECK_
+</div>
+
+<p>
+Vadí mi to opravdu?
+</p>
+
+<p>
+Řekla jsem to jasně?
+</p>
+
+<p>
+Nebo čekám,
+že si to druhý domyslí?
+</p>
+
+<p>
+Stalo se to jednou?
+</p>
+
+<p>
+Nebo je to vzorec?
+</p>
+
+<p>
+Co udělám,
+pokud se to stane znovu?
+</p>
+
+<p>
+A jsem připravená
+to opravdu udělat?
+</p>
+
+</div>
+
+
+<h2>
+Hranice není trest
+</h2>
+
+<p>
+Tohle si musím
+občas připomenout.
+</p>
+
+<p>
+Hranice není:
+</p>
+
+<p class="command">
+„TEĎ TI UKÁŽU.“
+</p>
+
+<p>
+Není to pomsta.
+</p>
+
+<p>
+Není to hra.
+</p>
+
+<p>
+Není to způsob,
+jak někoho donutit,
+aby dělal to,
+co chci.
+</p>
+
+<p>
+Pro mě je to:
+</p>
+
+<p class="quote">
+<strong>
+„Tohle je místo,
+kde už nejdu
+proti sobě.“
+</strong>
+</p>
+
+
+<h2>
+A co když se někdo naštve?
+</h2>
+
+<p>
+Možná se naštve.
+</p>
+
+<p>
+Možná ne.
+</p>
+
+<p>
+Možná odejde.
+</p>
+
+<p>
+Možná zůstane.
+</p>
+
+<p>
+Ale moje hranice
+nemůže existovat jen tehdy,
+když s ní všichni souhlasí.
+</p>
+
+<p class="quote">
+<strong>
+Jinak to není hranice.
+
+Je to žádost
+o schválení.
+</strong>
+</p>
+
+
+<h2>
+Nový program
+</h2>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+„JEŠTĚ CHVÍLI POČKÁM.“
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="command">
+„VIDÍM TO.
+
+ŘEKNU TO.
+
+A PAK BUDU SLEDOVAT,
+CO SE OPRAVDU DĚJE.“
+</p>
+
+<p>
+Protože někdy
+se věci opravdu změní.
+</p>
+
+<p>
+A někdy právě reakce
+na moji hranici ukáže,
+co jsem potřebovala vědět.
+</p>
+
+
+<p class="status">
+BUG IDENTIFIED ✓
+
+<br><br>
+
+BOUNDARY SYSTEM:
+RECONFIGURING...
+</p>
+
+
+<a class="btn primary" href="bug-006.html">
+NEXT BUG: JEŠTĚ TO ZACHRÁNÍM →
+</a>
+
+<a class="btn" href="bug-004.html">
+← PREVIOUS BUG: JO, JASNĚ, V POHODĚ
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+BUG 005 LOGGED ✓
+
+<br><br>
+
+<span class="red">
+BOUNDARY WARNING MAY RETURN.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL RUNNING ●
+</span>
+
+</footer>
+
+
+</main>
+
+</body>
+</html>
