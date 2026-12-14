@@ -14,78 +14,71 @@
   --muted:#919a94;
   --green:#68ff91;
   --red:#ff6767;
-  --line:#253029;
+  --line:#302525;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth}
 
 body{
   margin:0;
   background:
-    radial-gradient(
-      circle at 50% -10%,
-      #241313 0,
-      #080a09 34%
-    );
+    radial-gradient(circle at 50% -10%,#241313 0,#080a09 36%);
   color:var(--text);
-  font-family:
-    ui-monospace,
-    SFMono-Regular,
-    Menlo,
-    Consolas,
-    monospace;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   line-height:1.6;
 }
 
 .wrap{
   max-width:680px;
   margin:auto;
-  padding:22px 18px 72px;
+  padding:18px 16px 70px;
 }
 
 .top{
   display:flex;
   justify-content:space-between;
-  gap:14px;
+  gap:10px;
+  font-size:10px;
   color:var(--muted);
-  font-size:11px;
 }
 
-.green{
-  color:var(--green);
-}
+.green{color:var(--green)}
+.red{color:var(--red)}
 
-.red{
-  color:var(--red);
+.online-dot{
+  display:inline-block;
+  animation:onlineBlink 1.8s infinite;
 }
 
 .hero{
-  padding:70px 0 50px;
+  padding:65px 0 45px;
 }
 
 .system{
   color:var(--red);
   font-size:12px;
   letter-spacing:.09em;
+  animation:errorBlink 1.4s infinite;
 }
 
 h1{
-  font-size:clamp(48px,16vw,78px);
-  line-height:.92;
-  letter-spacing:-.06em;
-  margin:14px 0 25px;
+  font-size:clamp(52px,18vw,80px);
+  line-height:.88;
+  letter-spacing:-.07em;
+  margin:15px 0 25px;
+  position:relative;
 }
 
-h2{
-  font-size:22px;
-  line-height:1.25;
-  margin:0 0 14px;
+h1::after{
+  content:"BUGS";
+  position:absolute;
+  left:2px;
+  top:1px;
+  color:rgba(255,103,103,.16);
+  z-index:-1;
+  animation:glitch 3s infinite;
 }
 
 .intro{
@@ -94,34 +87,88 @@ h2{
 
 .quote{
   border-left:2px solid var(--red);
-  padding:4px 0 4px 17px;
+  padding:5px 0 5px 16px;
   margin:28px 0;
-  font-size:20px;
+  font-size:19px;
 }
 
-.counter{
-  margin-top:28px;
-  padding:14px 16px;
+
+/* SCANNER */
+
+.scanner{
+  margin:32px 0 10px;
+  padding:20px 17px;
   border:1px solid var(--red);
-  border-radius:5px;
-  color:var(--red);
+  border-radius:7px;
+  background:#0d0b0b;
 }
+
+.scan-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+}
+
+.scan-track{
+  width:100%;
+  height:9px;
+  border:1px solid var(--red);
+  margin-top:16px;
+  overflow:hidden;
+}
+
+.scan-bar{
+  width:0;
+  height:100%;
+  background:var(--red);
+  transition:width .08s linear;
+}
+
+.scan-info{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  margin-top:11px;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.scan-result{
+  color:var(--red);
+  margin-top:14px;
+  font-weight:700;
+}
+
+
+/* BUG CARDS */
 
 .feed{
   display:grid;
   gap:14px;
+  margin-top:35px;
 }
 
 .bug{
-  padding:23px 18px;
+  padding:22px 17px;
   border:1px solid var(--line);
   border-radius:7px;
-  background:
-    linear-gradient(
-      180deg,
-      #151010,
-      #0b0e0c
-    );
+  background:linear-gradient(180deg,#151010,#0b0e0c);
+
+  opacity:0;
+  transform:translateY(20px);
+  transition:
+    opacity .55s ease,
+    transform .55s ease,
+    border-color .25s ease;
+}
+
+.bug.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.bug:active{
+  border-color:var(--red);
 }
 
 .number{
@@ -129,6 +176,12 @@ h2{
   font-size:11px;
   letter-spacing:.1em;
   margin:0 0 10px;
+}
+
+.bug h2{
+  margin:0 0 14px;
+  font-size:21px;
+  line-height:1.25;
 }
 
 .bug p{
@@ -142,13 +195,16 @@ h2{
 
 .status{
   color:var(--red);
-  font-size:12px;
+  font-size:11px;
   margin-top:18px;
 }
 
+
+/* REPORT */
+
 .report{
   margin-top:50px;
-  padding:23px 18px;
+  padding:23px 17px;
   border:1px solid var(--red);
   border-radius:7px;
   background:#0b0e0c;
@@ -156,13 +212,17 @@ h2{
 
 .report-title{
   color:var(--red);
-  font-size:12px;
+  font-size:11px;
   letter-spacing:.09em;
+}
+
+.report h2{
+  font-size:24px;
 }
 
 .transition{
   margin-top:20px;
-  padding:23px 18px;
+  padding:23px 17px;
   border:1px solid var(--green);
   border-radius:7px;
   background:#0b0e0c;
@@ -170,25 +230,47 @@ h2{
 
 .transition-title{
   color:var(--green);
-  font-size:12px;
+  font-size:11px;
   letter-spacing:.09em;
 }
 
+
+/* BUTTONS */
+
 .btn{
-  display:block;
+  display:flex;
+  align-items:center;
+  min-height:54px;
+  width:100%;
+
   border:1px solid var(--green);
-  border-radius:4px;
+  border-radius:5px;
+
   color:var(--green);
   text-decoration:none;
+
   padding:14px 16px;
-  margin-top:14px;
+  margin-top:12px;
+
+  font-weight:700;
+
+  transition:
+    background .18s ease,
+    color .18s ease,
+    transform .18s ease;
+}
+
+.btn:active{
+  transform:scale(.985);
 }
 
 .btn.primary{
   background:var(--green);
   color:#041007;
-  font-weight:700;
 }
+
+
+/* FOOTER */
 
 .footer{
   margin-top:55px;
@@ -197,6 +279,82 @@ h2{
   text-align:center;
   color:var(--muted);
 }
+
+
+/* ANIMATIONS */
+
+@keyframes errorBlink{
+  0%,80%,100%{opacity:1}
+  85%{opacity:.25}
+  90%{opacity:1}
+  95%{opacity:.4}
+}
+
+@keyframes onlineBlink{
+  0%,100%{opacity:1}
+  50%{opacity:.45}
+}
+
+@keyframes glitch{
+  0%,92%,100%{
+    transform:translate(0);
+  }
+  94%{
+    transform:translate(3px,-1px);
+  }
+  96%{
+    transform:translate(-2px,1px);
+  }
+  98%{
+    transform:translate(2px,0);
+  }
+}
+
+
+/* SMALL MOBILE */
+
+@media(max-width:380px){
+
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .top{
+    font-size:9px;
+  }
+
+  .bug{
+    padding:20px 15px;
+  }
+
+  .bug h2{
+    font-size:20px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+}
+
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce){
+
+  *,
+  *::before,
+  *::after{
+    animation:none !important;
+    transition:none !important;
+  }
+
+  .bug{
+    opacity:1;
+    transform:none;
+  }
+}
+
 </style>
 </head>
 
@@ -213,7 +371,7 @@ LILIANA OS / BUGS
 </span>
 
 <span class="green">
-SYSTEM ONLINE ●
+SYSTEM ONLINE <span class="online-dot">●</span>
 </span>
 
 </header>
@@ -222,7 +380,7 @@ SYSTEM ONLINE ●
 <section class="hero">
 
 <p class="system">
-WELL... SHIT.
+ERROR DETECTED ●
 </p>
 
 <h1>
@@ -232,12 +390,14 @@ BUGS
 <p class="intro">
 Ne.
 
+<br><br>
+
 Nejsem rozbitá.
 </p>
 
 <p>
-Ale pár programů
-mi v hlavě běží fakt dlouho
+Ale pár programů mi v hlavě
+běží fakt dlouho
 a občas udělají takovej bordel,
 že by člověk nejradši
 celý systém vypnul
@@ -260,8 +420,33 @@ A když už to konečně vidím,
 můžu s tím začít něco dělat.
 </p>
 
-<div class="counter">
-8 BUGS DETECTED
+
+<div class="scanner">
+
+<div class="scan-title">
+SCANNING SYSTEM...
+</div>
+
+<div class="scan-track">
+<div class="scan-bar" id="scanBar"></div>
+</div>
+
+<div class="scan-info">
+
+<span>
+SCAN: <span id="scanPercent">0</span>%
+</span>
+
+<span>
+FOUND: <span id="bugCount">0</span>/8
+</span>
+
+</div>
+
+<div class="scan-result" id="scanResult">
+SEARCHING...
+</div>
+
 </div>
 
 </section>
@@ -286,9 +471,7 @@ Tohle už znám.
 
 <p>
 Někoho mám ráda
-a místo toho,
-abych prostě byla,
-moje hlava začne:
+a moje hlava začne:
 </p>
 
 <p class="highlight">
@@ -320,13 +503,9 @@ BUG 002
 
 <p>
 Jedna zpráva.
-</p>
 
-<p>
 Jedna divná věta.
-</p>
 
-<p>
 Někdo chvíli neodepíše.
 </p>
 
@@ -409,9 +588,7 @@ I když moje vnitřní odpověď je:
 
 <p>
 A potom jsem nasraná.
-</p>
 
-<p>
 Hlavně sama na sebe. 😄
 </p>
 
@@ -431,10 +608,6 @@ BUG 005
 <h2>
 VÍM, ŽE MI TO VADÍ
 </h2>
-
-<p>
-Tohle je pěkná klasika.
-</p>
 
 <p>
 Hranici vidím.
@@ -487,17 +660,11 @@ co opravovat.
 
 <p>
 Vztah.
-</p>
 
-<p>
 Situaci.
-</p>
 
-<p>
 Člověka.
-</p>
 
-<p>
 Sebe.
 </p>
 
@@ -552,8 +719,7 @@ Někdy nehledám odpověď.
 Jen chci,
 aby mi někdo dovolil
 udělat to,
-co už jsem se dávno
-rozhodla udělat.
+co už jsem se dávno rozhodla udělat.
 </p>
 
 <p class="status">
@@ -643,7 +809,9 @@ automaticky ho odstranit.
 
 <p class="red">
 BUGS DETECTED.
+
 <br><br>
+
 SYSTEM STILL RUNNING.
 </p>
 
@@ -702,6 +870,130 @@ NO PERFECT SYSTEM FOUND.
 
 
 </main>
+
+
+<script>
+
+const scanBar =
+  document.getElementById("scanBar");
+
+const scanPercent =
+  document.getElementById("scanPercent");
+
+const bugCount =
+  document.getElementById("bugCount");
+
+const scanResult =
+  document.getElementById("scanResult");
+
+const reduceMotion =
+  window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+if(reduceMotion){
+
+  scanBar.style.width = "100%";
+  scanPercent.textContent = "100";
+  bugCount.textContent = "8";
+  scanResult.textContent =
+    "8 BUGS DETECTED ●";
+
+}else{
+
+  let progress = 0;
+
+  const scanTimer =
+    setInterval(function(){
+
+      progress += 2;
+
+      if(progress > 100){
+        progress = 100;
+      }
+
+      scanBar.style.width =
+        progress + "%";
+
+      scanPercent.textContent =
+        progress;
+
+      const found =
+        Math.min(
+          8,
+          Math.floor(progress / 12.5)
+        );
+
+      bugCount.textContent =
+        found;
+
+      if(progress >= 100){
+
+        clearInterval(scanTimer);
+
+        bugCount.textContent = "8";
+
+        scanResult.textContent =
+          "8 BUGS DETECTED ●";
+
+      }
+
+    },40);
+
+}
+
+
+/* Reveal cards */
+
+const cards =
+  document.querySelectorAll(".bug");
+
+if(
+  reduceMotion ||
+  !("IntersectionObserver" in window)
+){
+
+  cards.forEach(function(card){
+    card.classList.add("show");
+  });
+
+}else{
+
+  const observer =
+    new IntersectionObserver(
+      function(entries){
+
+        entries.forEach(
+          function(entry){
+
+            if(entry.isIntersecting){
+
+              entry.target
+                .classList.add("show");
+
+              observer.unobserve(
+                entry.target
+              );
+
+            }
+
+          }
+        );
+
+      },
+      {
+        threshold:0.12
+      }
+    );
+
+  cards.forEach(function(card){
+    observer.observe(card);
+  });
+
+}
+
+</script>
+
 
 </body>
 </html>
