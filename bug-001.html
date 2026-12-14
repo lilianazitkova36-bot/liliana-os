@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUG 001 | LILIANA OS</title>
+
+<style>
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#302525;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #241313 0,
+      #080a09 36%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.red{
+  color:var(--red);
+}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(38px,13vw,66px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--red);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0d0b0b;
+}
+
+.check-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+}
+
+.status{
+  color:var(--red);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  margin-top:12px;
+  border:1px solid var(--green);
+  border-radius:5px;
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+}
+</style>
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+
+<header class="top">
+
+<span>
+LILIANA OS / BUG 001
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+BUG 001 / FEAR OF BEING LEFT
+</p>
+
+<h1>
+STEJNĚ<br>
+MĚ OPUSTÍ
+</h1>
+
+<p class="red">
+ERROR DETECTED...
+</p>
+
+<p>
+Tohle je jeden z těch BUGů,
+u kterých už dneska dokážu říct:
+</p>
+
+<p>
+<strong>
+Jo.
+
+Tohle znám.
+</strong>
+</p>
+
+</section>
+
+
+<article class="content">
+
+
+<h2>
+Všechno je v pohodě...
+</h2>
+
+<p>
+Někdo přijde do mého života.
+</p>
+
+<p>
+Je mi s ním dobře.
+</p>
+
+<p>
+Nic zásadního
+se ještě ani nestalo.
+</p>
+
+<p>
+A moje hlava?
+</p>
+
+<p class="quote">
+<strong>
+„Stejně mě jednou opustí.“
+</strong>
+</p>
+
+<p>
+Výborně. 😄
+</p>
+
+<p>
+Člověk by mohl
+prostě prožívat něco hezkého.
+</p>
+
+<p>
+Ale ne.
+</p>
+
+<p>
+Můj systém už si radši
+dopředu připraví konec.
+</p>
+
+
+<h2>
+A co je na tom nejhorší?
+</h2>
+
+<p>
+Že když tomu začnu věřit,
+můžu se podle toho
+začít i chovat.
+</p>
+
+<p>
+Začnu hledat důkazy.
+</p>
+
+<p>
+Jedna divná zpráva.
+</p>
+
+<p>
+Jiný tón.
+</p>
+
+<p>
+Chvíli neodepíše.
+</p>
+
+<p>
+Něco není úplně podle mě.
+</p>
+
+<p>
+A hlava:
+</p>
+
+<p class="quote">
+<strong>
+„VIDÍŠ?
+
+UŽ TO ZAČÍNÁ.“
+</strong>
+</p>
+
+<p>
+Přitom možná
+nezačíná vůbec nic.
+</p>
+
+
+<div class="log">
+
+<strong>
+BUG LOOP_
+</strong>
+
+<p>
+Mám někoho ráda.
+</p>
+
+<p>↓</p>
+
+<p>
+Začnu se bát,
+že o něj přijdu.
+</p>
+
+<p>↓</p>
+
+<p>
+Začnu sledovat,
+jestli už to náhodou nepřichází.
+</p>
+
+<p>↓</p>
+
+<p>
+Reaguju i na věci,
+které možná nic neznamenají.
+</p>
+
+<p>↓</p>
+
+<p>
+Situace se začne měnit.
+</p>
+
+</div>
+
+
+<h2>
+Ondra mi to ukázal docela hezky
+</h2>
+
+<p>
+Ne hezky ve smyslu,
+že to bylo příjemný.
+</p>
+
+<p>
+Spíš hezky názorně. 😄
+</p>
+
+<p>
+S Ondrou jsem měla období,
+kdy jsem najednou měla
+svoje lidi,
+práci,
+partu
+a pocit,
+že někam patřím.
+</p>
+
+<p>
+A přesto jsem si pořád
+někde uvnitř říkala,
+že mě stejně opustí.
+</p>
+
+<p>
+Že to nemyslí vážně.
+</p>
+
+<p>
+Že to jednou skončí.
+</p>
+
+<p>
+A dneska už se dokážu
+podívat i na sebe
+a připustit:
+</p>
+
+<p class="quote">
+<strong>
+Možná jsem se někdy
+začala chovat podle konce,
+který ještě vůbec nenastal.
+</strong>
+</p>
+
+<p>
+A nakonec jsem odešla dřív,
+než bych riskovala,
+že konec přijde sám.
+</p>
+
+<p>
+Tohle uvědomění nebylo:
+</p>
+
+<p>
+<strong>
+„Takže všechno byla moje vina.“
+</strong>
+</p>
+
+<p>
+To vůbec.
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="quote">
+<strong>
+„Aha.
+
+Takže i já mám v tomhle
+nějaký svůj program.“
+</strong>
+</p>
+
+
+<h2>
+Proč to moje hlava dělá?
+</h2>
+
+<p>
+Upřímně?
+</p>
+
+<p>
+Nevím přesně.
+</p>
+
+<p>
+A nepotřebuju si na to
+vymyslet diagnózu,
+abych si toho mohla všimnout.
+</p>
+
+<p>
+Možná se moje hlava
+snaží být připravená.
+</p>
+
+<p>
+Možná si myslí:
+</p>
+
+<p class="quote">
+<strong>
+„Když budu čekat nejhorší,
+nebude to potom tolik bolet.“
+</strong>
+</p>
+
+<p>
+Jenže problém je,
+že potom můžu prožívat
+ten strach ještě dávno předtím,
+než se vůbec něco stane.
+</p>
+
+<p>
+A někdy se nestane nic.
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+BUG CHECK_
+</div>
+
+<p>
+Stalo se právě teď
+opravdu něco?
+</p>
+
+<p>
+Nebo už moje hlava
+píše konec příběhu?
+</p>
+
+<p>
+Mám důkaz?
+</p>
+
+<p>
+Nebo mám strach?
+</p>
+
+<p>
+Reaguju na člověka přede mnou?
+</p>
+
+<p>
+Nebo na něco,
+co už znám z minulosti?
+</p>
+
+</div>
+
+
+<h2>
+A co s tím?
+</h2>
+
+<p>
+Nemám magické tlačítko:
+</p>
+
+<p class="quote">
+<strong>
+DELETE FEAR.
+</strong>
+</p>
+
+<p>
+Škoda. 😄
+</p>
+
+<p>
+Ale mám něco jiného.
+</p>
+
+<p>
+Můžu si toho
+začít všimnout dřív.
+</p>
+
+<p>
+Můžu se zastavit.
+</p>
+
+<p>
+Nemusím okamžitě reagovat.
+</p>
+
+<p>
+Nemusím každou změnu
+automaticky číst jako konec.
+</p>
+
+<p>
+A hlavně:
+</p>
+
+<p class="quote">
+<strong>
+Nemusím odejít první
+jen proto,
+aby náhodou někdo
+neodešel ode mě.
+</strong>
+</p>
+
+
+<h2>
+Nový program?
+</h2>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+„URČITĚ MĚ NIKDY NEOPUSTÍ.“
+</p>
+
+<p>
+Protože to taky nevím.
+</p>
+
+<p>
+Lidi můžou odejít.
+</p>
+
+<p>
+Vztahy můžou skončit.
+</p>
+
+<p>
+Život se mění.
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="command">
+„TEĎ JSEM TADY.
+
+A BUDU REAGOVAT
+NA TO,
+CO SE OPRAVDU DĚJE.“
+</p>
+
+<p>
+To mi dává
+mnohem větší smysl.
+</p>
+
+
+<p class="status">
+BUG IDENTIFIED ✓
+
+<br><br>
+
+AUTOMATIC RESPONSE:
+UNDER REVIEW
+</p>
+
+
+<a class="btn primary" href="bug-002.html">
+NEXT BUG: 48 SCÉNÁŘŮ ZA MINUTU →
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+BUG 001 LOGGED ✓
+
+<br><br>
+
+<span class="red">
+BUG MAY RETURN.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL RUNNING ●
+</span>
+
+</footer>
+
+
+</main>
+
+</body>
+</html>
