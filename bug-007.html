@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a09">
+
+<title>BUG 007 | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --red:#ff6767;
+  --line:#302525;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #241313 0,
+      #080a09 36%
+    );
+  color:var(--text);
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.red{
+  color:var(--red);
+}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--red);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(37px,12vw,64px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--red);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:
+    linear-gradient(
+      180deg,
+      #151010,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--red);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0d0b0b;
+}
+
+.check-title{
+  color:var(--red);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+}
+
+.status{
+  color:var(--red);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 16px;
+  margin-top:12px;
+  border:1px solid var(--green);
+  border-radius:5px;
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="wrap">
+
+<header class="top">
+
+<span>
+LILIANA OS / BUG 007
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+BUG 007 / WAITING FOR APPROVAL
+</p>
+
+<h1>
+POTŘEBUJU<br>
+POTVRZENÍ
+</h1>
+
+<p class="red">
+VALIDATION REQUEST SENT...
+</p>
+
+<p>
+Já už často
+odpověď znám.
+</p>
+
+<p>
+Jen ještě obejdu
+pět lidí,
+abych zjistila,
+jestli mi ji schválí. 😂
+</p>
+
+</section>
+
+
+<article class="content">
+
+<h2>
+A myslíš, že jo?
+</h2>
+
+<p>
+Něco chci.
+</p>
+
+<p>
+Už o tom přemýšlím.
+</p>
+
+<p>
+Vlastně už jsem
+skoro rozhodnutá.
+</p>
+
+<p>
+A stejně:
+</p>
+
+<p class="quote">
+<strong>
+„A co myslíš ty?“
+</strong>
+</p>
+
+<p>
+Pak další člověk.
+</p>
+
+<p>
+A další.
+</p>
+
+<p>
+Ideálně dokud někdo
+neřekne přesně to,
+co jsem chtěla slyšet. 😄
+</p>
+
+
+<div class="log">
+
+<strong>
+APPROVAL LOOP_
+</strong>
+
+<p>
+Vím,
+co chci.
+</p>
+
+<p>↓</p>
+
+<p>
+Nevěřím úplně
+svému rozhodnutí.
+</p>
+
+<p>↓</p>
+
+<p>
+Zeptám se někoho.
+</p>
+
+<p>↓</p>
+
+<p>
+Odpověď se mi nelíbí.
+</p>
+
+<p>↓</p>
+
+<p>
+Zeptám se někoho dalšího.
+</p>
+
+<p>↓</p>
+
+<p>
+WAITING FOR APPROVAL...
+</p>
+
+</div>
+
+
+<h2>
+Možná nehledám radu
+</h2>
+
+<p>
+A tohle je ten rozdíl,
+kterého jsem si
+začala všímat.
+</p>
+
+<p>
+Někdy radu opravdu potřebuju.
+</p>
+
+<p>
+Někdo může vidět něco,
+co já nevidím.
+</p>
+
+<p>
+Někdo může mít zkušenost,
+kterou nemám.
+</p>
+
+<p>
+To je v pohodě.
+</p>
+
+<p>
+Ale někdy se neptám proto,
+že nevím.
+</p>
+
+<p class="quote">
+<strong>
+Ptám se proto,
+že chci povolení.
+</strong>
+</p>
+
+
+<h2>
+Povolení od koho vlastně?
+</h2>
+
+<p>
+A to je docela dobrá otázka.
+</p>
+
+<p>
+Protože někdy čekám,
+až mi někdo řekne:
+</p>
+
+<p class="quote">
+<strong>
+„Jo.
+
+Můžeš.“
+</strong>
+</p>
+
+<p>
+Jenže proč by ten člověk
+měl vědět líp než já,
+co mám udělat
+se svým životem?
+</p>
+
+<p>
+Může znát část.
+</p>
+
+<p>
+Může mě znát.
+</p>
+
+<p>
+Může mít dobrý názor.
+</p>
+
+<p>
+Ale nebude žít
+výsledek mého rozhodnutí.
+</p>
+
+<p>
+Já jo.
+</p>
+
+
+<h2>
+A co když se rozhodnu blbě?
+</h2>
+
+<p>
+No.
+</p>
+
+<p>
+Tak se možná
+rozhodnu blbě. 😄
+</p>
+
+<p>
+To je taky možnost.
+</p>
+
+<p>
+Dřív jsem možná chtěla
+najít člověka,
+který mi zaručí,
+že moje rozhodnutí
+dopadne správně.
+</p>
+
+<p>
+Jenže nikdo
+takovou záruku nemá.
+</p>
+
+<p class="quote">
+<strong>
+Cizí souhlas
+nezaručuje dobrý výsledek.
+</strong>
+</p>
+
+<p>
+Stejně jako cizí nesouhlas
+automaticky neznamená,
+že dělám chybu.
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+APPROVAL CHECK_
+</div>
+
+<p>
+Chci opravdu radu?
+</p>
+
+<p>
+Nebo už jsem rozhodnutá?
+</p>
+
+<p>
+Hledám nový pohled?
+</p>
+
+<p>
+Nebo člověka,
+který mi řekne ANO?
+</p>
+
+<p>
+Co bych udělala,
+kdyby mi nikdo
+nemohl poradit?
+</p>
+
+<p>
+A čí život
+ponese důsledky
+toho rozhodnutí?
+</p>
+
+</div>
+
+
+<h2>
+Nemusím přestat poslouchat lidi
+</h2>
+
+<p>
+Tohle není:
+</p>
+
+<p class="command">
+„NIKDY SE NIKOHO
+NA NIC NEPTEJ.“
+</p>
+
+<p>
+To by byla zase
+druhá blbost. 😄
+</p>
+
+<p>
+Můžu si nechat poradit.
+</p>
+
+<p>
+Můžu poslouchat.
+</p>
+
+<p>
+Můžu si vzít
+cizí zkušenost.
+</p>
+
+<p>
+Ale potom se potřebuju
+vrátit k sobě.
+</p>
+
+<p class="quote">
+<strong>
+Rada je informace.
+
+Rozhodnutí je moje.
+</strong>
+</p>
+
+
+<h2>
+A když všichni řeknou ne?
+</h2>
+
+<p>
+Možná mají pravdu.
+</p>
+
+<p>
+Možná vidí něco,
+co já přehlížím.
+</p>
+
+<p>
+Takže se zastavím
+a podívám se na to.
+</p>
+
+<p>
+Ale potom se stejně
+musím rozhodnout já.
+</p>
+
+<p>
+Protože už jsem zažila,
+že člověk může
+poslouchat všechny kolem...
+</p>
+
+<p>
+...a úplně při tom
+přestat slyšet sám sebe.
+</p>
+
+
+<h2>
+Nový program
+</h2>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+„ŘEKNI MI,
+CO MÁM UDĚLAT.“
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="command">
+„ŘEKNI MI,
+JAK TO VIDÍŠ TY.
+
+A JÁ SI ROZHODNU,
+CO S TÍM UDĚLÁM.“
+</p>
+
+<p>
+Protože někdy odpověď
+opravdu nemám.
+</p>
+
+<p>
+Ale někdy ji mám.
+</p>
+
+<p>
+A jen čekám,
+až mi ji někdo schválí.
+</p>
+
+<p class="quote">
+<strong>
+Hledám odpověď?
+
+Nebo hledám povolení?
+</strong>
+</p>
+
+
+<p class="status">
+BUG IDENTIFIED ✓
+
+<br><br>
+
+EXTERNAL VALIDATION:
+UNDER REVIEW
+</p>
+
+
+<a class="btn primary" href="bug-008.html">
+NEXT BUG: UDĚLÁM TO, AŽ SI BUDU JISTÁ →
+</a>
+
+<a class="btn" href="bug-006.html">
+← PREVIOUS BUG: JEŠTĚ TO ZACHRÁNÍM
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+BUG 007 LOGGED ✓
+
+<br><br>
+
+<span class="red">
+APPROVAL REQUEST MAY RETURN.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL RUNNING ●
+</span>
+
+</footer>
+
+</main>
+
+</body>
+</html>
