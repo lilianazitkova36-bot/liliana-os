@@ -1,16 +1,11 @@
 <!doctype html>
 <html lang="cs">
-
 <head>
-
 <meta charset="utf-8">
-
-<meta name="viewport"
-content="width=device-width,initial-scale=1,viewport-fit=cover">
-
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080a09">
 
-<title>REPAIR 008 | LILIANA OS</title>
+<title>REPAIR 008 / TRY AGAIN | LILIANA OS</title>
 
 <style>
 
@@ -33,23 +28,13 @@ html{
 
 body{
   margin:0;
-
-  background:
-    radial-gradient(
-      circle at 50% -10%,
-      #102027 0,
-      #080a09 36%
-    );
-
+  background:radial-gradient(
+    circle at 50% -10%,
+    #102027 0,
+    #080a09 36%
+  );
   color:var(--text);
-
-  font-family:
-    ui-monospace,
-    SFMono-Regular,
-    Menlo,
-    Consolas,
-    monospace;
-
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   line-height:1.7;
 }
 
@@ -71,7 +56,8 @@ body{
   color:var(--green);
 }
 
-.blue{
+.blue,
+.tag{
   color:var(--blue);
 }
 
@@ -81,7 +67,6 @@ body{
 }
 
 .tag{
-  color:var(--blue);
   font-size:12px;
   letter-spacing:.09em;
 }
@@ -115,21 +100,21 @@ h2{
   line-height:1.45;
 }
 
-.log{
+.log,
+.check{
   border:1px solid var(--line);
   border-radius:7px;
   padding:20px 17px;
   margin:34px 0;
-
-  background:
-    linear-gradient(
-      180deg,
-      #101519,
-      #0b0e0c
-    );
+  background:linear-gradient(
+    180deg,
+    #101519,
+    #0b0e0c
+  );
 }
 
-.log strong{
+.log strong,
+.check strong{
   display:block;
   color:var(--blue);
   font-size:11px;
@@ -138,18 +123,7 @@ h2{
 }
 
 .check{
-  border:1px solid var(--blue);
-  border-radius:7px;
-  padding:20px 17px;
-  margin:34px 0;
-  background:#0b0f11;
-}
-
-.check-title{
-  color:var(--blue);
-  font-size:11px;
-  letter-spacing:.09em;
-  margin-bottom:15px;
+  border-color:var(--blue);
 }
 
 .command{
@@ -166,17 +140,17 @@ h2{
   margin:32px 0;
 }
 
-.summary{
+.summary,
+.next-module{
   margin:45px 0 30px;
   padding:22px 17px;
-
   border:1px solid var(--blue);
   border-radius:7px;
-
   background:#0b0f11;
 }
 
-.summary-title{
+.summary-title,
+.next-label{
   color:var(--blue);
   font-size:12px;
   letter-spacing:.09em;
@@ -187,11 +161,10 @@ h2{
   display:flex;
   justify-content:space-between;
   gap:14px;
-
   padding:11px 0;
   border-bottom:1px solid var(--line);
-
   font-size:12px;
+  overflow-wrap:anywhere;
 }
 
 .summary-row:last-child{
@@ -199,38 +172,25 @@ h2{
 }
 
 .next-module{
-  margin:45px 0 30px;
-  padding:22px 17px;
-
-  border:1px solid var(--green);
-  border-radius:7px;
-
-  background:#0b0e0c;
+  border-color:var(--green);
 }
 
 .next-label{
   color:var(--green);
-  font-size:12px;
-  letter-spacing:.09em;
 }
 
 .btn{
   display:flex;
   align-items:center;
-
   width:100%;
   min-height:54px;
-
   padding:14px 16px;
   margin-top:12px;
-
   border:1px solid var(--green);
   border-radius:5px;
-
   color:var(--green);
   text-decoration:none;
   font-weight:700;
-
   overflow-wrap:anywhere;
 }
 
@@ -248,7 +208,6 @@ h2{
   margin-top:45px;
   padding-top:35px;
   border-top:1px solid var(--line);
-
   text-align:center;
   color:var(--muted);
 }
@@ -271,7 +230,6 @@ h2{
 }
 
 </style>
-
 </head>
 
 
@@ -310,18 +268,12 @@ SYSTEM RECOVERY ACTIVE...
 
 <p>
 Tak jo.
-</p>
 
-<p>
-BUG jsme našli.
-</p>
+BUG nalezen.
 
-<p>
-Opravu jsme nainstalovali.
-</p>
+Oprava nainstalovaná.
 
-<p>
-Chvíli to fungovalo.
+Dokonce chvíli fungovala.
 </p>
 
 <p>
@@ -330,13 +282,15 @@ A potom?
 
 <p>
 <strong>
-Ten samej BUG
-se objevil znovu.
+Ten samej zasranej BUG je zpátky.
 </strong>
+😂
 </p>
 
-<p>
-No výborně. 😂
+<p class="quote">
+<strong>
+ERROR: SAME SHIT, DIFFERENT DAY.
+</strong>
 </p>
 
 </section>
@@ -346,88 +300,96 @@ No výborně. 😂
 
 
 <h2>
-Vždyť už jsem to pochopila!
+Já už to přece pochopila!
 </h2>
 
 <p>
-Tohle je na práci
-na sobě někdy
-úplně nejlepší.
+Vždyť já už o tom
+dokonce napsala článek.
 </p>
 
 <p>
-Něco pochopím.
+Vím, co dělám.
+
+Vím, proč mi to škodí.
+
+Dokonce vím,
+jak bych chtěla reagovat jinak.
 </p>
 
 <p>
-Dojde mi,
-proč to dělám.
+A pak přijde
+jedna obyčejná situace...
 </p>
 
 <p>
-Dokonce už vím,
-jak bych chtěla
-reagovat jinak.
-</p>
-
-<p>
-A potom přijde
-nějaká situace.
-</p>
-
-<p>
-A já?
+...a já předvedu
+úplně stejný číslo jako minule.
 </p>
 
 <p class="quote">
 <strong>
-Zareaguju úplně stejně
-jako předtím.
+Tak pardon,
+očividně si můj mozek
+nepřečetl poslední aktualizaci. 😂
 </strong>
 </p>
 
+
+<div class="log">
+
+<strong>
+INSTALLATION LOG_
+</strong>
+
 <p>
-Ty vole.
+UPDATE DOWNLOADED ✓
 </p>
 
 <p>
-Tak k čemu
-bylo všechno
-to přemýšlení? 😄
+NEW RESPONSE LEARNED ✓
 </p>
+
+<p>
+OLD PATTERN TRIGGERED...
+</p>
+
+<p>
+INSTALLATION FAILED?
+</p>
+
+<p>
+NOT QUITE.
+</p>
+
+</div>
 
 
 <h2>
-Pochopit neznamená automaticky změnit
+Pochopit není totéž co změnit
 </h2>
 
 <p>
-A právě tohle
-je důležitá část.
+Tohle mě štve asi nejvíc.
 </p>
 
 <p>
-To,
-že něco pochopím,
-neznamená,
-že moje staré reakce
-okamžitě zmizí.
+Když už něco jednou pochopím,
+čekala bych,
+že se to samo přepne.
 </p>
 
 <p>
-Některé věci
-jsem opakovala
-hodně dlouho.
+Jenže některé reakce
+mi v hlavě běžely
+opravdu dlouho.
 </p>
 
 <p>
-Takže možná
-není úplně realistické
-čekat,
-že po jednom
-velkém uvědomění
-už nikdy neudělám
-stejnou chybu.
+Jeden velký
+„aha!“ moment
+ještě automaticky
+neodinstaluje.
 </p>
 
 <p class="quote">
@@ -435,373 +397,225 @@ stejnou chybu.
 Pochopit BUG
 je první krok.
 
-Naučit se reagovat jinak
-je další část práce.
+<br><br>
+
+Všimnout si ho
+při další situaci
+je krok druhý.
 </strong>
 </p>
 
 
-<div class="log">
-
-<strong>OLD SYSTEM RESPONSE_</strong>
-
-<p>
-BUG DETECTED.
-</p>
-
-<p>↓</p>
-
-<p>
-REPAIR INSTALLED.
-</p>
-
-<p>↓</p>
-
-<p>
-SAME BUG RETURNS.
-</p>
-
-<p>↓</p>
-
-<p>
-„ZASE JSEM TO POKAZILA.“
-</p>
-
-<p>↓</p>
-
-<p>
-SELF BLAME ACTIVE.
-</p>
-
-<p>↓</p>
-
-<p>
-MOTIVATION: LOW.
-</p>
-
-</div>
-
-
 <h2>
-Nejsem zpátky na začátku
+Třeba už jsem rychlejší
 </h2>
 
 <p>
-A tohle si potřebuju
-občas připomenout.
+Dřív jsem mohla
+udělat průser
+a dojít mi to za měsíc.
 </p>
 
 <p>
-Když se starý vzorec
-vrátí,
-neznamená to,
-že všechny předchozí
-kroky zmizely.
+Dneska si třeba
+všimnu za deset minut,
+že jsem zase
+jednala ze strachu.
 </p>
 
 <p>
-Možná jsem si
-toho tentokrát
-všimla rychleji.
-</p>
-
-<p>
-Možná jsem
-se zastavila
-o pár minut dřív.
-</p>
-
-<p>
-Možná jsem
-se omluvila.
-</p>
-
-<p>
-Možná jsem
-dokázala změnit
-aspoň část reakce.
-</p>
-
-<p>
-A možná jsem
-tentokrát jen pochopila,
-co se právě stalo.
-</p>
-
-<p class="quote">
 <strong>
-Pokrok nemusí znamenat,
-že už nikdy neudělám
-stejnou chybu.
-
-Pokrok může být i to,
-že ji poznám dřív.
+Tak hele, zlepšení! 😂
 </strong>
 </p>
 
-
-<h2>
-A co když to zase pokazím?
-</h2>
-
 <p>
-No tak to zkusím
-znovu. 😄
+Ještě to není dokonalý.
 </p>
 
 <p>
-Samozřejmě tím nemyslím,
-že svoje chování
-nemusím řešit.
-</p>
-
-<p>
-Když někomu ublížím,
-nestačí říct:
+Ale aspoň systém
+začal posílat
+upozornění včas.
 </p>
 
 <p class="command">
-„SORRY,
-TO BYL MŮJ BUG.“
+BUG DETECTION SPEED: IMPROVED ✓
 </p>
 
 <p>
-To by bylo
-docela pohodlný. 😂
+Pokrok může být,
+že se zastavím dřív.
 </p>
 
 <p>
-Pořád mám
-odpovědnost
-za to,
-co dělám.
+Že se omluvím.
 </p>
 
 <p>
-Můžu se omluvit.
+Že něco napravím.
 </p>
 
 <p>
-Napravit,
-co napravit jde.
-</p>
-
-<p>
-A příště
-zkusit něco jiného.
-</p>
-
-<p class="quote">
-<strong>
-Vysvětlení mojeho chování
-není automaticky omluva
-pro jeho důsledky.
-</strong>
+Nebo že si konečně přiznám,
+co se právě stalo.
 </p>
 
 
 <h2>
-Nechci se opravovat nenávistí
+Jen si tím neomluvím všechno
 </h2>
 
 <p>
-Tohle je další věc,
-kterou se učím.
-</p>
-
-<p>
-Když udělám chybu,
-můžu si nadávat.
-</p>
-
-<p>
-Můžu sama sebe
-shodit.
-</p>
-
-<p>
-Můžu si říkat,
-že jsem úplně
-neschopná.
-</p>
-
-<p>
-Ale pomůže mi to?
-</p>
-
-<p>
-Možná se budu
-chvíli cítit ještě hůř.
-</p>
-
-<p>
-A potom?
-</p>
-
-<p>
-Stejně budu potřebovat
-zjistit,
-co udělat jinak.
+Samozřejmě nemůžu
+někomu ublížit
+a pak jen mávnout rukou:
 </p>
 
 <p class="quote">
 <strong>
+„Sorry, to byl můj BUG.“
+</strong>
+</p>
+
+<p>
+To by bylo moc pohodlný. 😄
+</p>
+
+<p>
+Za svoje rozhodnutí
+nesu odpovědnost
+i tehdy,
+když už rozumím tomu,
+odkud moje reakce přišla.
+</p>
+
+<p>
+Můžu říct promiň,
+napravit, co jde,
+a příště zkusit
+konkrétní změnu.
+</p>
+
+
+<h2>
+Nadávat si taky není oprava
+</h2>
+
+<p>
+„Výborně, Liliano.
+
+Zase jsi to dokázala.“
+</p>
+
+<p>
+A pak se zarazím.
+</p>
+
+<p>
+Počkej.
+</p>
+
+<p>
+Já se vážně snažím
+opravit svoje chování
+tím, že si nadávám?
+</p>
+
+<p>
+<strong>
+No tak to je geniální metoda. 😂
+</strong>
+</p>
+
+<p class="command">
+SELF-DESTRUCTION IS NOT A REPAIR TOOL.
+</p>
+
+<p>
 Nemusím se nenávidět,
 abych se mohla změnit.
-</strong>
+</p>
+
+<p>
+Vlastně bych si tím
+práci akorát ztížila.
 </p>
 
 
 <div class="check">
 
-<div class="check-title">
+<strong>
 RECOVERY CHECK_
-</div>
-
-<p>
-Co se právě stalo?
-</p>
+</strong>
 
 <p>
 Který starý BUG
-se znovu spustil?
+se mi právě spustil?
 </p>
 
 <p>
-Všimla jsem si ho
-tentokrát dřív?
+Čeho jsem si tentokrát
+všimla dřív?
 </p>
 
 <p>
-Co ho mohlo spustit?
+Komu nebo čemu
+jsem svojí reakcí ublížila?
 </p>
 
 <p>
-Jak jsem reagovala?
+Co můžu napravit
+právě teď?
 </p>
 
 <p>
-Co můžu napravit?
-</p>
-
-<p>
-A co bych chtěla
-příště zkusit jinak?
+Jakou jedinou věc
+zkusím příště jinak?
 </p>
 
 </div>
 
 
 <h2>
-Někdy stačí malý rozdíl
+Oprava není kouzelný tlačítko
 </h2>
 
 <p>
-Dřív jsem
-mohla reagovat
-okamžitě.
-</p>
-
-<p>
-Dneska třeba
-počkám pět minut.
-</p>
-
-<p>
-Dřív jsem
-všemu automaticky
-věřila.
-</p>
-
-<p>
-Dneska se zeptám:
+Kéž bych měla
+někde v hlavě
+velké zelené tlačítko:
 </p>
 
 <p class="command">
-„MÁM PRO TO DŮKAZ?“
+OPRAVIT VŠECHNY PROBLÉMY
 </p>
 
 <p>
-Dřív jsem
-něco tolerovala
-donekonečna.
+Kliknu.
 </p>
 
 <p>
-Dneska si třeba
-aspoň uvědomím:
-</p>
-
-<p class="command">
-„TOHLE MI VADÍ.“
+Počkám tři sekundy.
 </p>
 
 <p>
-Možná ještě
-nezareaguju dokonale.
+Restartuju.
 </p>
 
 <p>
-Ale už se
-něco mění.
-</p>
-
-<p class="quote">
-<strong>
-Malý rozdíl
-je pořád rozdíl.
-</strong>
-</p>
-
-
-<h2>
-Oprava není jednorázová instalace
-</h2>
-
-<p>
-Kdyby práce
-na sobě fungovala
-jako aktualizace mobilu,
-bylo by to fantastický.
+Hotovo.
 </p>
 
 <p>
-Stáhnu update.
+Ale upřímně?
 </p>
 
 <p>
-Restartuju systém.
-</p>
-
-<p>
-A hotovo.
-</p>
-
-<p>
-Už nikdy strach.
-</p>
-
-<p>
-Už nikdy overthinking.
-</p>
-
-<p>
-Už nikdy
-špatné rozhodnutí.
-</p>
-
-<p>
-No jasně. 😂
-</p>
-
-<p>
-Jenže já nejsem
-mobilní aplikace.
-</p>
-
-<p>
-A některé věci
-se učím postupně.
+Asi bych ještě
+ten první den
+zvládla rozbít
+i tu novou verzi. 😂
 </p>
 
 <p class="quote">
@@ -812,58 +626,22 @@ REPAIR FINISHED FOREVER.
 </strong>
 </p>
 
-
-<h2>
-A někdy potřebuju další pomoc
-</h2>
-
 <p>
-Ne všechno
-musím vyřešit
-sama.
+Někdy budu
+potřebovat pauzu.
 </p>
 
 <p>
-Některé vzorce
-jsou hodně hluboké.
+Jindy reality check.
 </p>
 
 <p>
-Některé zkušenosti
-byly příliš těžké.
+Někdy říct NE.
 </p>
 
 <p>
-A někdy může dávat smysl
-promluvit si
-s někým,
-kdo mi pomůže
-se v tom vyznat.
-</p>
-
-<p>
-Kamarád.
-</p>
-
-<p>
-Někdo blízký.
-</p>
-
-<p>
-Nebo odborník,
-když je to potřeba.
-</p>
-
-<p>
-To není selhání.
-</p>
-
-<p class="quote">
-<strong>
-Požádat o pomoc
-může být další
-správný krok.
-</strong>
+A někdy požádat o pomoc,
+třeba i odbornou.
 </p>
 
 
@@ -872,26 +650,21 @@ AKCE → REAKCE
 </h2>
 
 <p>
-A samozřejmě
-se zase vracíme
-k mojí oblíbené věci.
-</p>
-
-<p class="command">
-AKCE → REAKCE
+To moje oblíbené kolečko
+funguje i tady.
 </p>
 
 <p>
-Něco zkusím.
+Všimnu si chyby.
+</p>
+
+<p>
+Zkusím jinou reakci.
 </p>
 
 <p>
 Podívám se,
-co se stalo.
-</p>
-
-<p>
-Něco zjistím.
+co to udělalo.
 </p>
 
 <p>
@@ -899,103 +672,52 @@ A podle toho
 upravím další krok.
 </p>
 
-<p>
-Nemusím mít
-dokonalý systém.
-</p>
-
-<p>
-Potřebuju systém,
-který se může učit.
-</p>
-
-
-<h2>
-Nový program
-</h2>
-
-<p>
-Ne:
-</p>
-
 <p class="command">
-„ZASE JSEM TO POKAZILA.
-
-TAKŽE JSEM
-ZPÁTKY NA NULE.“
+AKCE → REAKCE
+<br><br>
+NOVÁ INFORMACE
+<br><br>
+DALŠÍ KROK
 </p>
 
 <p>
-Spíš:
-</p>
-
-<p class="command">
-„DOBŘE.
-
-TENHLE BUG
-SE VRÁTIL.
-
-CO ZKUSÍM
-PŘÍŠTĚ JINAK?“
+Nemusím čekat
+na dokonalou verzi sebe.
 </p>
 
 <p>
-Protože další pokus
-nemusí být
-stejný pokus.
-</p>
-
-<p>
-Můžu do něj jít
-s novou zkušeností.
-</p>
-
-<p>
-S novým pohledem.
-</p>
-
-<p>
-S něčím,
-co jsem předtím
-nevěděla.
+Potřebuju verzi,
+která se dál učí.
 </p>
 
 
 <div class="log">
 
-<strong>NEW SYSTEM RESPONSE_</strong>
+<strong>
+NEW SYSTEM RESPONSE_
+</strong>
 
 <p>
 BUG DETECTED.
 </p>
 
-<p>↓</p>
-
 <p>
 OLD PATTERN RECOGNIZED.
 </p>
-
-<p>↓</p>
 
 <p>
 RESPONSIBILITY ACCEPTED.
 </p>
 
-<p>↓</p>
-
 <p>
 NEW RESPONSE SELECTED.
 </p>
-
-<p>↓</p>
 
 <p>
 TRY AGAIN.
 </p>
 
-<p>↓</p>
-
-<p>
+<p class="green">
 PROGRESS SAVED ✓
 </p>
 
@@ -1003,11 +725,11 @@ PROGRESS SAVED ✓
 
 
 <h2>
-Takže jsem opravená?
+Takže jsem konečně opravená?
 </h2>
 
 <p>
-HAHA.
+HAHAHAHA.
 </p>
 
 <p>
@@ -1015,45 +737,33 @@ Ne. 😂
 </p>
 
 <p>
-A upřímně?
+Ale už aspoň poznám,
+když mi v hlavě
+zase běží nějaká kravina.
 </p>
 
 <p>
-Už ani nechci
-čekat na moment,
-kdy budu
-úplně hotová.
+A občas ji dokonce
+dokážu zastavit.
 </p>
 
 <p>
-Protože takový
-moment možná
-ani neexistuje.
+To považuju za úspěch.
 </p>
 
 <p>
-Něco zvládnu.
-</p>
-
-<p>
-Něco pokazím.
-</p>
-
-<p>
-Něco pochopím.
-</p>
-
-<p>
-Něco změním.
-</p>
-
-<p>
-A pokračuju.
+Protože jestli mám čekat
+na den,
+kdy budu úplně bez chyby,
+tak tuhle knížku
+asi nikdy nedopíšu. 😂
 </p>
 
 <p class="quote">
 <strong>
-Nejsem dokončená verze.
+Nejsem finální verze.
+
+<br><br>
 
 Jsem systém,
 který se pořád učí.
@@ -1066,8 +776,7 @@ REPAIR INSTALLED ✓
 
 <br><br>
 
-TRY AGAIN:
-ENABLED
+TRY AGAIN: ENABLED
 
 <br><br>
 
@@ -1092,8 +801,8 @@ SYSTEM REPAIR REPORT_
 </div>
 
 <div class="summary-row">
-<span>PROGRESS</span>
-<strong class="green">SAVED ✓</strong>
+<span>SELF-AWARENESS</span>
+<strong class="green">IMPROVED ✓</strong>
 </div>
 
 <div class="summary-row">
@@ -1114,23 +823,19 @@ REPAIR COMPLETE?
 </h2>
 
 <p>
-LOL.
+<strong>
+LOL. NO. 😄
+</strong>
 </p>
 
 <p>
-NO. 😄
-</p>
-
-<p>
-Ale možná
-je systém
-o něco lepší
-než předtím.
+To ale neznamená,
+že se nic nezměnilo.
 </p>
 
 <p class="command">
 SYSTEM IMPROVED ✓
-
+<br>
 MAINTENANCE CONTINUES...
 </p>
 
@@ -1150,22 +855,13 @@ BUGy jsme našli.
 </p>
 
 <p>
-Některé opravy
-už známe.
+Některé opravy už známe.
 </p>
 
 <p>
-A teď možná
-přichází čas
-na další věc.
-</p>
-
-<p>
-<strong>
-Přestat s sebou
-tahat všechno,
+A teď možná nastal čas
+přestat tahat všechno,
 co už nepotřebuju.
-</strong>
 </p>
 
 <a class="btn primary" href="cleanup.html">
@@ -1201,20 +897,18 @@ REPAIR 008 INSTALLED ✓
 <br><br>
 
 <span class="blue">
-SYSTEM REPAIR SERIES COMPLETE.
+REPAIR COMPLETE? LOL. NO.
 </span>
 
 <br><br>
 
 <span class="green">
-SYSTEM STILL LEARNING ●
+LILIANA OS: ONLINE ●
 </span>
 
 </footer>
 
-
 </main>
 
 </body>
-
 </html>
