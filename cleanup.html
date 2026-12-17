@@ -21,8 +21,8 @@
   --text:#f2f5f3;
   --muted:#919a94;
   --green:#68ff91;
-  --yellow:#ffd75f;
-  --line:#303026;
+  --purple:#c69bff;
+  --line:#30263c;
 }
 
 *{
@@ -39,7 +39,7 @@ body{
   background:
     radial-gradient(
       circle at 50% -10%,
-      #211f10 0,
+      #211629 0,
       #080a09 36%
     );
 
@@ -58,14 +58,13 @@ body{
 .wrap{
   max-width:680px;
   margin:auto;
-  padding:18px 16px 70px;
+  padding:18px 16px 72px;
 }
 
 .top{
   display:flex;
   justify-content:space-between;
   gap:10px;
-
   color:var(--muted);
   font-size:10px;
 }
@@ -74,26 +73,31 @@ body{
   color:var(--green);
 }
 
-.yellow{
-  color:var(--yellow);
+.purple{
+  color:var(--purple);
 }
 
 .hero{
-  padding:65px 0 45px;
+  padding:70px 0 50px;
 }
 
 .system{
-  color:var(--yellow);
+  color:var(--purple);
   font-size:12px;
   letter-spacing:.09em;
 }
 
 h1{
-  font-size:clamp(43px,15vw,74px);
-  line-height:.9;
+  font-size:clamp(48px,16vw,78px);
+  line-height:.92;
   letter-spacing:-.065em;
-
   margin:15px 0 25px;
+}
+
+h2{
+  font-size:22px;
+  line-height:1.25;
+  margin:0 0 14px;
 }
 
 .intro{
@@ -101,68 +105,73 @@ h1{
 }
 
 .quote{
-  border-left:2px solid var(--yellow);
-
-  padding:5px 0 5px 16px;
+  border-left:2px solid var(--purple);
+  padding:5px 0 5px 17px;
   margin:28px 0;
-
   font-size:19px;
 }
 
-.cleanup-status{
-  border:1px solid var(--yellow);
+.scanner{
+  margin:35px 0 10px;
+  padding:22px 17px;
+
+  border:1px solid var(--purple);
   border-radius:7px;
 
-  padding:20px 17px;
-  margin:32px 0;
-
-  background:#10100b;
+  background:#100d13;
 }
 
-.cleanup-title{
-  color:var(--yellow);
-
+.scan-title{
+  color:var(--purple);
   font-size:11px;
   letter-spacing:.09em;
 }
 
-.track{
+.scan-track{
   width:100%;
   height:9px;
 
-  margin-top:16px;
+  margin-top:18px;
 
-  border:1px solid var(--yellow);
+  border:1px solid var(--purple);
+  border-radius:2px;
+
   overflow:hidden;
 }
 
-.bar{
+.scan-bar{
   width:0;
   height:100%;
-
-  background:var(--yellow);
-
+  background:var(--purple);
   transition:width .08s linear;
 }
 
-.progress{
-  margin-top:11px;
+.scan-info{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
 
-  color:var(--yellow);
+  margin-top:12px;
+
+  color:var(--muted);
+  font-size:11px;
+}
+
+.scan-result{
+  margin-top:16px;
+  color:var(--purple);
   font-size:12px;
+  font-weight:700;
 }
 
 .feed{
   display:grid;
   gap:14px;
-
   margin-top:35px;
 }
 
-.cleanup{
-  display:block;
-
-  padding:22px 17px;
+.clean{
+  padding:23px 18px;
 
   border:1px solid var(--line);
   border-radius:7px;
@@ -170,31 +179,19 @@ h1{
   background:
     linear-gradient(
       180deg,
-      #15150f,
+      #17111d,
       #0b0e0c
     );
-
-  color:inherit;
-  text-decoration:none;
 }
 
 .number{
-  color:var(--yellow);
-
+  color:var(--purple);
   font-size:11px;
   letter-spacing:.1em;
-
-  margin:0 0 10px;
+  margin:0 0 12px;
 }
 
-.cleanup h2{
-  margin:0 0 14px;
-
-  font-size:21px;
-  line-height:1.25;
-}
-
-.cleanup p{
+.clean p{
   margin:10px 0;
 }
 
@@ -204,35 +201,36 @@ h1{
 }
 
 .status{
-  color:var(--yellow);
-
-  font-size:11px;
-
+  color:var(--purple);
+  font-size:12px;
   margin-top:18px;
 }
 
-.summary{
-  margin-top:50px;
+.open{
+  display:flex;
+  align-items:center;
 
-  padding:23px 17px;
+  width:100%;
+  min-height:54px;
 
-  border:1px solid var(--yellow);
-  border-radius:7px;
-
-  background:#10100b;
-}
-
-.summary-label{
-  color:var(--yellow);
-
-  font-size:11px;
-  letter-spacing:.09em;
-}
-
-.next{
   margin-top:20px;
+  padding:14px 16px;
 
-  padding:23px 17px;
+  border:1px solid var(--purple);
+  border-radius:5px;
+
+  color:var(--purple);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.open:active{
+  background:#211629;
+}
+
+.transition{
+  margin-top:50px;
+  padding:23px 18px;
 
   border:1px solid var(--green);
   border-radius:7px;
@@ -240,10 +238,9 @@ h1{
   background:#0b0e0c;
 }
 
-.next-label{
+.transition-title{
   color:var(--green);
-
-  font-size:11px;
+  font-size:12px;
   letter-spacing:.09em;
 }
 
@@ -261,7 +258,6 @@ h1{
   border-radius:5px;
 
   color:var(--green);
-
   text-decoration:none;
   font-weight:700;
 }
@@ -269,6 +265,12 @@ h1{
 .btn.primary{
   background:var(--green);
   color:#041007;
+}
+
+.open:focus-visible,
+.btn:focus-visible{
+  outline:3px solid var(--green);
+  outline-offset:3px;
 }
 
 .footer{
@@ -288,12 +290,29 @@ h1{
     padding-right:14px;
   }
 
-  .cleanup{
+  .clean{
     padding:20px 15px;
   }
 
+  .open,
   .btn{
     font-size:14px;
+  }
+
+  h2{
+    font-size:20px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  *,
+  *::before,
+  *::after{
+    animation:none !important;
+    transition:none !important;
+    scroll-behavior:auto !important;
   }
 
 }
@@ -324,7 +343,7 @@ SYSTEM ONLINE ●
 <section class="hero">
 
 <p class="system">
-CLEAN UP MODE ACTIVE 🧹
+REMOVING UNNECESSARY FILES...
 </p>
 
 <h1>
@@ -333,48 +352,91 @@ UP
 </h1>
 
 <p class="intro">
-Něco jsme našli.
+Tak jo.
 
-Něco jsme opravili.
+Teď trochu uklidíme.
+</p>
 
-A něco už možná
-nemusíme dál tahat.
+<p>
+Protože některé věci
+si s sebou tahám
+už tak dlouho,
+že bych za ně
+pomalu mohla platit nájem. 😂
 </p>
 
 <p>
 Staré myšlenky.
+</p>
 
-Staré vztahy.
+<p>
+Staré vzorce.
+</p>
 
-Staré přesvědčení.
+<p>
+Staré představy.
+</p>
 
-Staré verze sebe.
+<p>
+A věci,
+které už dávno
+nepatří do mojí
+současné verze.
 </p>
 
 <p class="quote">
 
 <strong>
-Ne všechno,
-co bylo součástí mého systému,
-v něm musí zůstat navždy.
+Nemusím smazat minulost.
+
+<br><br>
+
+Stačí přestat
+některé její části
+pouštět pořád dokola.
 </strong>
 
 </p>
 
 
-<div class="cleanup-status">
+<div class="scanner">
 
-<div class="cleanup-title">
-SCANNING OLD FILES...
+<div class="scan-title">
+SCANNING UNNECESSARY FILES...
 </div>
 
-<div class="track">
-<div class="bar" id="cleanupBar"></div>
+<div class="scan-track">
+
+<div
+  class="scan-bar"
+  id="scanBar">
 </div>
 
-<div class="progress">
-CLEAN UP STATUS:
-<span id="cleanupPercent">0</span>%
+</div>
+
+
+<div class="scan-info">
+
+<span>
+SCAN:
+<span id="scanPercent">0</span>%
+</span>
+
+<span>
+FOUND:
+<span id="cleanCount">0</span>/8
+</span>
+
+</div>
+
+
+<div
+  class="scan-result"
+  id="scanResult"
+  aria-live="polite">
+
+SEARCHING...
+
 </div>
 
 </div>
@@ -385,301 +447,314 @@ CLEAN UP STATUS:
 <section class="feed">
 
 
-<article class="cleanup">
+<article class="clean">
 
 <p class="number">
-CLEAN UP 001
+CLEAN 001
 </p>
 
 <h2>
-OLD THOUGHTS
+MINULOST NEZMĚNÍM
 </h2>
 
 <p>
-Ne každá myšlenka,
-kterou mám dlouho,
-je automaticky pravda.
+Můžu ji rozebírat
+třeba milionkrát.
 </p>
 
 <p class="highlight">
-Některé myšlenky
-jsou jen staré soubory.
+Ale zpátky se nevrátím.
+</p>
+
+<p>
+A možná už nemusím.
 </p>
 
 <p class="status">
-SCAN READY_
+PAST FILE DETECTED
 </p>
+
+<a class="open" href="clean-001.html">
+OPEN CLEAN →
+</a>
 
 </article>
 
 
-<article class="cleanup">
+<article class="clean">
 
 <p class="number">
-CLEAN UP 002
+CLEAN 002
 </p>
 
 <h2>
-OLD BELIEFS
+CIZÍ NÁZORY NEJSOU MOJE PRAVDA
 </h2>
 
 <p>
-Co když některým věcem věřím
-jen proto,
-že jsem je slyšela tolikrát?
+Každý má názor.
+</p>
+
+<p>
+A některý lidi
+jich mají snad
+celou továrnu. 😂
 </p>
 
 <p class="highlight">
-INSTALLED ≠ TRUE
+Nemusím si všechny
+instalovat do hlavy.
 </p>
 
 <p class="status">
-BELIEF CHECK READY_
+EXTERNAL DATA REVIEW
 </p>
+
+<a class="open" href="clean-002.html">
+OPEN CLEAN →
+</a>
 
 </article>
 
 
-<article class="cleanup">
+<article class="clean">
 
 <p class="number">
-CLEAN UP 003
+CLEAN 003
 </p>
 
 <h2>
-OLD RELATIONSHIPS
+SMAZAT STARÁ OČEKÁVÁNÍ
 </h2>
 
 <p>
-Ne každé spojení
-musí zůstat aktivní navždy.
+Měla bych už vědět.
 </p>
 
 <p>
-A ne každý člověk,
-který patřil do staré verze života,
-musí patřit i do nové.
+Měla bych být dál.
+</p>
+
+<p>
+Měla bych mít všechno vyřešené.
 </p>
 
 <p class="highlight">
-CONNECTION REVIEW REQUIRED
+A kdo to vlastně nařídil?
 </p>
 
 <p class="status">
-NETWORK CLEAN UP READY_
+EXPECTATION FILE FOUND
 </p>
+
+<a class="open" href="clean-003.html">
+OPEN CLEAN →
+</a>
 
 </article>
 
 
-<article class="cleanup">
+<article class="clean">
 
 <p class="number">
-CLEAN UP 004
+CLEAN 004
 </p>
 
 <h2>
-GUILT FILES
+NEMUSÍM ODPUSTIT VŠECHNO
 </h2>
 
 <p>
-Kolik věcí pořád nosím,
-i když už s nimi
-nemůžu nic udělat?
-</p>
-
-<p class="highlight">
-Poučení si nechám.
-
-Nekonečný trest ne.
-</p>
-
-<p class="status">
-OLD FILE DETECTED_
-</p>
-
-</article>
-
-
-<article class="cleanup">
-
-<p class="number">
-CLEAN UP 005
-</p>
-
-<h2>
-OTHER PEOPLE'S SETTINGS
-</h2>
-
-<p>
-Co bych měla.
-
-Jak bych měla žít.
-
-Co je správně.
-
-Co už je moc.
-</p>
-
-<p class="highlight">
-Možná některá nastavení
-ani nejsou moje.
-</p>
-
-<p class="status">
-OWNER CHECK REQUIRED_
-</p>
-
-</article>
-
-
-<article class="cleanup">
-
-<p class="number">
-CLEAN UP 006
-</p>
-
-<h2>
-MENTAL CACHE
-</h2>
-
-<p>
-Nedořešené rozhovory.
-
-Situace,
-které si přehrávám pořád dokola.
-
-Věci,
-které už dávno skončily.
-</p>
-
-<p class="highlight">
-Nemusím mít otevřených
-47 záložek v hlavě. 😄
-</p>
-
-<p class="status">
-CACHE CLEAR AVAILABLE_
-</p>
-
-</article>
-
-
-<article class="cleanup">
-
-<p class="number">
-CLEAN UP 007
-</p>
-
-<h2>
-OLD VERSION OF ME
-</h2>
-
-<p>
-Možná už nejsem člověk,
-kterým jsem byla.
+Některé věci
+mě prostě bolely.
 </p>
 
 <p>
-A přesto se někdy snažím
-žít podle jeho nastavení.
-</p>
-
-<p class="highlight">
-OLD VERSION DETECTED.
-</p>
-
-<p class="status">
-VERSION REVIEW READY_
-</p>
-
-</article>
-
-
-<article class="cleanup">
-
-<p class="number">
-CLEAN UP 008
-</p>
-
-<h2>
-EMPTY SPACE
-</h2>
-
-<p>
-Smazat něco starého
-neznamená,
-že musím okamžitě vědět,
-čím prázdné místo zaplním.
-</p>
-
-<p class="highlight">
-Prázdno není chyba systému.
-
-Někdy je to volné místo
-pro něco nového.
-</p>
-
-<p class="status">
-SPACE AVAILABLE ✓
-</p>
-
-</article>
-
-
-</section>
-
-
-<section class="summary">
-
-<p class="summary-label">
-CLEAN UP REPORT_
-</p>
-
-<h2>
-DELETE EVERYTHING?
-</h2>
-
-<p class="highlight">
-NO. 😄
-</p>
-
-<p>
-Cílem není
-vymazat vlastní minulost.
-</p>
-
-<p>
-Ani předstírat,
+A nemám povinnost
+předstírat,
 že se nic nestalo.
 </p>
 
+<p class="highlight">
+Posunout se dál
+neznamená všechno schválit.
+</p>
+
+<p class="status">
+FORCED FORGIVENESS DISABLED
+</p>
+
+<a class="open" href="clean-004.html">
+OPEN CLEAN →
+</a>
+
+</article>
+
+
+<article class="clean">
+
+<p class="number">
+CLEAN 005
+</p>
+
+<h2>
+PŘESTAT SE TRESTAT
+</h2>
+
 <p>
-Chci jen rozeznat,
-co si dál nechávám...
+Jo.
+
+Udělala jsem chyby.
 </p>
 
 <p>
-...a co už nemusím
-nosit do další verze sebe.
+A některý byly
+fakt výstavní. 😂
 </p>
 
-<p class="yellow">
-
-SPACE RECOVERED ✓
-
-<br><br>
-
-CLEAN UP CONTINUES...
-
+<p class="highlight">
+Ale nemusím si je
+každý ráno
+pouštět jako budík.
 </p>
+
+<p class="status">
+SELF-PUNISHMENT DETECTED
+</p>
+
+<a class="open" href="clean-005.html">
+OPEN CLEAN →
+</a>
+
+</article>
+
+
+<article class="clean">
+
+<p class="number">
+CLEAN 006
+</p>
+
+<h2>
+STARÁ VERZE MĚ
+</h2>
+
+<p>
+Některé věci
+jsem dřív dělala jinak.
+</p>
+
+<p>
+Jinak přemýšlela.
+</p>
+
+<p>
+Jinak reagovala.
+</p>
+
+<p class="highlight">
+Ale nemusím taková
+zůstat navždy.
+</p>
+
+<p class="status">
+OLD VERSION DETECTED
+</p>
+
+<a class="open" href="clean-006.html">
+OPEN CLEAN →
+</a>
+
+</article>
+
+
+<article class="clean">
+
+<p class="number">
+CLEAN 007
+</p>
+
+<h2>
+UDĚLAT MÍSTO NOVÝM VĚCEM
+</h2>
+
+<p>
+Když pořád držím
+úplně všechno staré...
+</p>
+
+<p class="highlight">
+Kam mám jako dát
+něco nového? 😄
+</p>
+
+<p>
+Občas je potřeba
+trochu místa.
+</p>
+
+<p class="status">
+STORAGE OPTIMIZATION AVAILABLE
+</p>
+
+<a class="open" href="clean-007.html">
+OPEN CLEAN →
+</a>
+
+</article>
+
+
+<article class="clean">
+
+<p class="number">
+CLEAN 008
+</p>
+
+<h2>
+DELETE COMPLETE?
+</h2>
+
+<p>
+Takže hotovo?
+</p>
+
+<p>
+Všechno vyčištěno?
+</p>
+
+<p>
+Minulost odstraněná?
+</p>
+
+<p class="highlight">
+HAHA.
+
+Ne. 😂
+</p>
+
+<p>
+Ale už možná
+nemusím všechno
+tahat pořád s sebou.
+</p>
+
+<p class="status">
+CLEAN UP IN PROGRESS ●
+</p>
+
+<a class="open" href="clean-008.html">
+OPEN CLEAN →
+</a>
+
+</article>
+
 
 </section>
 
 
-<section class="next">
+<section class="transition">
 
-<p class="next-label">
+<p class="transition-title">
 NEXT SYSTEM MODULE_
 </p>
 
@@ -688,15 +763,23 @@ NEXT SYSTEM MODULE_
 </h2>
 
 <p>
-Systém je lehčí.
+Něco jsme opravili.
 </p>
 
 <p>
-A teď možná nastal čas
-spustit ho trochu jinak.
+Něco uklidili.
 </p>
 
-<a class="btn primary" href="index.html#restart">
+<p>
+A teď?
+</p>
+
+<p class="highlight">
+Možná je čas
+začít další verzi.
+</p>
+
+<a class="btn primary" href="restart.html">
 START RESTART →
 </a>
 
@@ -705,9 +788,18 @@ START RESTART →
 
 <footer class="footer">
 
-<p class="yellow">
-CLEAN UP ACTIVE 🧹
+<p class="purple">
+8 CLEAN UP TASKS FOUND
 </p>
+
+<p>
+CLEAN UP DOES NOT DELETE HISTORY.
+</p>
+
+<p class="green">
+SYSTEM STILL RUNNING ●
+</p>
+
 
 <a class="btn" href="repair.html">
 ← BACK TO SYSTEM REPAIR
@@ -726,33 +818,75 @@ CLEAN UP ACTIVE 🧹
 <script>
 
 const bar =
-  document.getElementById("cleanupBar");
+  document.getElementById("scanBar");
 
 const percent =
-  document.getElementById("cleanupPercent");
+  document.getElementById("scanPercent");
 
-let value = 0;
+const count =
+  document.getElementById("cleanCount");
 
-const timer =
-  setInterval(function(){
+const result =
+  document.getElementById("scanResult");
 
-    value++;
+const reduceMotion =
+  window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
 
-    if(value > 100){
-      value = 100;
-    }
+function updateScan(progress){
 
-    bar.style.width =
-      value + "%";
+  bar.style.width =
+    progress + "%";
 
-    percent.textContent =
-      value;
+  percent.textContent =
+    progress;
 
-    if(value >= 100){
-      clearInterval(timer);
-    }
+  const found =
+    Math.min(
+      8,
+      Math.floor(progress * 8 / 100)
+    );
 
-  },25);
+  count.textContent =
+    found;
+
+  if(progress >= 100){
+
+    count.textContent = "8";
+
+    result.textContent =
+      "8 CLEAN UP TASKS FOUND ✓";
+
+  }
+
+}
+
+if(reduceMotion){
+
+  updateScan(100);
+
+}else{
+
+  let progress = 0;
+
+  const timer =
+    setInterval(function(){
+
+      progress += 2;
+
+      if(progress >= 100){
+
+        progress = 100;
+        clearInterval(timer);
+
+      }
+
+      updateScan(progress);
+
+    },40);
+
+}
 
 </script>
 
