@@ -1,0 +1,1220 @@
+<!doctype html>
+<html lang="cs">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<meta name="theme-color" content="#080a09">
+
+<title>REPAIR 008 | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --blue:#61d8ff;
+  --line:#253039;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #102027 0,
+      #080a09 36%
+    );
+
+  color:var(--text);
+
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.blue{
+  color:var(--blue);
+}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--blue);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(40px,13vw,68px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--blue);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      #101519,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--blue);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--blue);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0b0f11;
+}
+
+.check-title{
+  color:var(--blue);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+  overflow-wrap:anywhere;
+}
+
+.status{
+  color:var(--blue);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.summary{
+  margin:45px 0 30px;
+  padding:22px 17px;
+
+  border:1px solid var(--blue);
+  border-radius:7px;
+
+  background:#0b0f11;
+}
+
+.summary-title{
+  color:var(--blue);
+  font-size:12px;
+  letter-spacing:.09em;
+  margin-bottom:18px;
+}
+
+.summary-row{
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+
+  padding:11px 0;
+  border-bottom:1px solid var(--line);
+
+  font-size:12px;
+}
+
+.summary-row:last-child{
+  border-bottom:0;
+}
+
+.next-module{
+  margin:45px 0 30px;
+  padding:22px 17px;
+
+  border:1px solid var(--green);
+  border-radius:7px;
+
+  background:#0b0e0c;
+}
+
+.next-label{
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+
+  width:100%;
+  min-height:54px;
+
+  padding:14px 16px;
+  margin-top:12px;
+
+  border:1px solid var(--green);
+  border-radius:5px;
+
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+
+  overflow-wrap:anywhere;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.btn:focus-visible{
+  outline:3px solid var(--blue);
+  outline-offset:3px;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+
+  h2{
+    font-size:23px;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+
+<header class="top">
+
+<span>
+LILIANA OS / REPAIR 008
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+REPAIR 008 / TRY AGAIN
+</p>
+
+<h1>
+TAK TO<br>
+ZKUSÍM ZNOVU
+</h1>
+
+<p class="blue">
+SYSTEM RECOVERY ACTIVE...
+</p>
+
+<p>
+Tak jo.
+</p>
+
+<p>
+BUG jsme našli.
+</p>
+
+<p>
+Opravu jsme nainstalovali.
+</p>
+
+<p>
+Chvíli to fungovalo.
+</p>
+
+<p>
+A potom?
+</p>
+
+<p>
+<strong>
+Ten samej BUG
+se objevil znovu.
+</strong>
+</p>
+
+<p>
+No výborně. 😂
+</p>
+
+</section>
+
+
+<article class="content">
+
+
+<h2>
+Vždyť už jsem to pochopila!
+</h2>
+
+<p>
+Tohle je na práci
+na sobě někdy
+úplně nejlepší.
+</p>
+
+<p>
+Něco pochopím.
+</p>
+
+<p>
+Dojde mi,
+proč to dělám.
+</p>
+
+<p>
+Dokonce už vím,
+jak bych chtěla
+reagovat jinak.
+</p>
+
+<p>
+A potom přijde
+nějaká situace.
+</p>
+
+<p>
+A já?
+</p>
+
+<p class="quote">
+<strong>
+Zareaguju úplně stejně
+jako předtím.
+</strong>
+</p>
+
+<p>
+Ty vole.
+</p>
+
+<p>
+Tak k čemu
+bylo všechno
+to přemýšlení? 😄
+</p>
+
+
+<h2>
+Pochopit neznamená automaticky změnit
+</h2>
+
+<p>
+A právě tohle
+je důležitá část.
+</p>
+
+<p>
+To,
+že něco pochopím,
+neznamená,
+že moje staré reakce
+okamžitě zmizí.
+</p>
+
+<p>
+Některé věci
+jsem opakovala
+hodně dlouho.
+</p>
+
+<p>
+Takže možná
+není úplně realistické
+čekat,
+že po jednom
+velkém uvědomění
+už nikdy neudělám
+stejnou chybu.
+</p>
+
+<p class="quote">
+<strong>
+Pochopit BUG
+je první krok.
+
+Naučit se reagovat jinak
+je další část práce.
+</strong>
+</p>
+
+
+<div class="log">
+
+<strong>OLD SYSTEM RESPONSE_</strong>
+
+<p>
+BUG DETECTED.
+</p>
+
+<p>↓</p>
+
+<p>
+REPAIR INSTALLED.
+</p>
+
+<p>↓</p>
+
+<p>
+SAME BUG RETURNS.
+</p>
+
+<p>↓</p>
+
+<p>
+„ZASE JSEM TO POKAZILA.“
+</p>
+
+<p>↓</p>
+
+<p>
+SELF BLAME ACTIVE.
+</p>
+
+<p>↓</p>
+
+<p>
+MOTIVATION: LOW.
+</p>
+
+</div>
+
+
+<h2>
+Nejsem zpátky na začátku
+</h2>
+
+<p>
+A tohle si potřebuju
+občas připomenout.
+</p>
+
+<p>
+Když se starý vzorec
+vrátí,
+neznamená to,
+že všechny předchozí
+kroky zmizely.
+</p>
+
+<p>
+Možná jsem si
+toho tentokrát
+všimla rychleji.
+</p>
+
+<p>
+Možná jsem
+se zastavila
+o pár minut dřív.
+</p>
+
+<p>
+Možná jsem
+se omluvila.
+</p>
+
+<p>
+Možná jsem
+dokázala změnit
+aspoň část reakce.
+</p>
+
+<p>
+A možná jsem
+tentokrát jen pochopila,
+co se právě stalo.
+</p>
+
+<p class="quote">
+<strong>
+Pokrok nemusí znamenat,
+že už nikdy neudělám
+stejnou chybu.
+
+Pokrok může být i to,
+že ji poznám dřív.
+</strong>
+</p>
+
+
+<h2>
+A co když to zase pokazím?
+</h2>
+
+<p>
+No tak to zkusím
+znovu. 😄
+</p>
+
+<p>
+Samozřejmě tím nemyslím,
+že svoje chování
+nemusím řešit.
+</p>
+
+<p>
+Když někomu ublížím,
+nestačí říct:
+</p>
+
+<p class="command">
+„SORRY,
+TO BYL MŮJ BUG.“
+</p>
+
+<p>
+To by bylo
+docela pohodlný. 😂
+</p>
+
+<p>
+Pořád mám
+odpovědnost
+za to,
+co dělám.
+</p>
+
+<p>
+Můžu se omluvit.
+</p>
+
+<p>
+Napravit,
+co napravit jde.
+</p>
+
+<p>
+A příště
+zkusit něco jiného.
+</p>
+
+<p class="quote">
+<strong>
+Vysvětlení mojeho chování
+není automaticky omluva
+pro jeho důsledky.
+</strong>
+</p>
+
+
+<h2>
+Nechci se opravovat nenávistí
+</h2>
+
+<p>
+Tohle je další věc,
+kterou se učím.
+</p>
+
+<p>
+Když udělám chybu,
+můžu si nadávat.
+</p>
+
+<p>
+Můžu sama sebe
+shodit.
+</p>
+
+<p>
+Můžu si říkat,
+že jsem úplně
+neschopná.
+</p>
+
+<p>
+Ale pomůže mi to?
+</p>
+
+<p>
+Možná se budu
+chvíli cítit ještě hůř.
+</p>
+
+<p>
+A potom?
+</p>
+
+<p>
+Stejně budu potřebovat
+zjistit,
+co udělat jinak.
+</p>
+
+<p class="quote">
+<strong>
+Nemusím se nenávidět,
+abych se mohla změnit.
+</strong>
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+RECOVERY CHECK_
+</div>
+
+<p>
+Co se právě stalo?
+</p>
+
+<p>
+Který starý BUG
+se znovu spustil?
+</p>
+
+<p>
+Všimla jsem si ho
+tentokrát dřív?
+</p>
+
+<p>
+Co ho mohlo spustit?
+</p>
+
+<p>
+Jak jsem reagovala?
+</p>
+
+<p>
+Co můžu napravit?
+</p>
+
+<p>
+A co bych chtěla
+příště zkusit jinak?
+</p>
+
+</div>
+
+
+<h2>
+Někdy stačí malý rozdíl
+</h2>
+
+<p>
+Dřív jsem
+mohla reagovat
+okamžitě.
+</p>
+
+<p>
+Dneska třeba
+počkám pět minut.
+</p>
+
+<p>
+Dřív jsem
+všemu automaticky
+věřila.
+</p>
+
+<p>
+Dneska se zeptám:
+</p>
+
+<p class="command">
+„MÁM PRO TO DŮKAZ?“
+</p>
+
+<p>
+Dřív jsem
+něco tolerovala
+donekonečna.
+</p>
+
+<p>
+Dneska si třeba
+aspoň uvědomím:
+</p>
+
+<p class="command">
+„TOHLE MI VADÍ.“
+</p>
+
+<p>
+Možná ještě
+nezareaguju dokonale.
+</p>
+
+<p>
+Ale už se
+něco mění.
+</p>
+
+<p class="quote">
+<strong>
+Malý rozdíl
+je pořád rozdíl.
+</strong>
+</p>
+
+
+<h2>
+Oprava není jednorázová instalace
+</h2>
+
+<p>
+Kdyby práce
+na sobě fungovala
+jako aktualizace mobilu,
+bylo by to fantastický.
+</p>
+
+<p>
+Stáhnu update.
+</p>
+
+<p>
+Restartuju systém.
+</p>
+
+<p>
+A hotovo.
+</p>
+
+<p>
+Už nikdy strach.
+</p>
+
+<p>
+Už nikdy overthinking.
+</p>
+
+<p>
+Už nikdy
+špatné rozhodnutí.
+</p>
+
+<p>
+No jasně. 😂
+</p>
+
+<p>
+Jenže já nejsem
+mobilní aplikace.
+</p>
+
+<p>
+A některé věci
+se učím postupně.
+</p>
+
+<p class="quote">
+<strong>
+REPAIR INSTALLED
+neznamená
+REPAIR FINISHED FOREVER.
+</strong>
+</p>
+
+
+<h2>
+A někdy potřebuju další pomoc
+</h2>
+
+<p>
+Ne všechno
+musím vyřešit
+sama.
+</p>
+
+<p>
+Některé vzorce
+jsou hodně hluboké.
+</p>
+
+<p>
+Některé zkušenosti
+byly příliš těžké.
+</p>
+
+<p>
+A někdy může dávat smysl
+promluvit si
+s někým,
+kdo mi pomůže
+se v tom vyznat.
+</p>
+
+<p>
+Kamarád.
+</p>
+
+<p>
+Někdo blízký.
+</p>
+
+<p>
+Nebo odborník,
+když je to potřeba.
+</p>
+
+<p>
+To není selhání.
+</p>
+
+<p class="quote">
+<strong>
+Požádat o pomoc
+může být další
+správný krok.
+</strong>
+</p>
+
+
+<h2>
+AKCE → REAKCE
+</h2>
+
+<p>
+A samozřejmě
+se zase vracíme
+k mojí oblíbené věci.
+</p>
+
+<p class="command">
+AKCE → REAKCE
+</p>
+
+<p>
+Něco zkusím.
+</p>
+
+<p>
+Podívám se,
+co se stalo.
+</p>
+
+<p>
+Něco zjistím.
+</p>
+
+<p>
+A podle toho
+upravím další krok.
+</p>
+
+<p>
+Nemusím mít
+dokonalý systém.
+</p>
+
+<p>
+Potřebuju systém,
+který se může učit.
+</p>
+
+
+<h2>
+Nový program
+</h2>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+„ZASE JSEM TO POKAZILA.
+
+TAKŽE JSEM
+ZPÁTKY NA NULE.“
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="command">
+„DOBŘE.
+
+TENHLE BUG
+SE VRÁTIL.
+
+CO ZKUSÍM
+PŘÍŠTĚ JINAK?“
+</p>
+
+<p>
+Protože další pokus
+nemusí být
+stejný pokus.
+</p>
+
+<p>
+Můžu do něj jít
+s novou zkušeností.
+</p>
+
+<p>
+S novým pohledem.
+</p>
+
+<p>
+S něčím,
+co jsem předtím
+nevěděla.
+</p>
+
+
+<div class="log">
+
+<strong>NEW SYSTEM RESPONSE_</strong>
+
+<p>
+BUG DETECTED.
+</p>
+
+<p>↓</p>
+
+<p>
+OLD PATTERN RECOGNIZED.
+</p>
+
+<p>↓</p>
+
+<p>
+RESPONSIBILITY ACCEPTED.
+</p>
+
+<p>↓</p>
+
+<p>
+NEW RESPONSE SELECTED.
+</p>
+
+<p>↓</p>
+
+<p>
+TRY AGAIN.
+</p>
+
+<p>↓</p>
+
+<p>
+PROGRESS SAVED ✓
+</p>
+
+</div>
+
+
+<h2>
+Takže jsem opravená?
+</h2>
+
+<p>
+HAHA.
+</p>
+
+<p>
+Ne. 😂
+</p>
+
+<p>
+A upřímně?
+</p>
+
+<p>
+Už ani nechci
+čekat na moment,
+kdy budu
+úplně hotová.
+</p>
+
+<p>
+Protože takový
+moment možná
+ani neexistuje.
+</p>
+
+<p>
+Něco zvládnu.
+</p>
+
+<p>
+Něco pokazím.
+</p>
+
+<p>
+Něco pochopím.
+</p>
+
+<p>
+Něco změním.
+</p>
+
+<p>
+A pokračuju.
+</p>
+
+<p class="quote">
+<strong>
+Nejsem dokončená verze.
+
+Jsem systém,
+který se pořád učí.
+</strong>
+</p>
+
+
+<p class="status">
+REPAIR INSTALLED ✓
+
+<br><br>
+
+TRY AGAIN:
+ENABLED
+
+<br><br>
+
+PROGRESS SAVED ●
+</p>
+
+
+<div class="summary">
+
+<div class="summary-title">
+SYSTEM REPAIR REPORT_
+</div>
+
+<div class="summary-row">
+<span>REPAIRS</span>
+<strong>08 / 08</strong>
+</div>
+
+<div class="summary-row">
+<span>BUGS</span>
+<strong>STILL POSSIBLE</strong>
+</div>
+
+<div class="summary-row">
+<span>PROGRESS</span>
+<strong class="green">SAVED ✓</strong>
+</div>
+
+<div class="summary-row">
+<span>MAINTENANCE</span>
+<strong>ACTIVE</strong>
+</div>
+
+<div class="summary-row">
+<span>FINAL VERSION</span>
+<strong>NOT FOUND</strong>
+</div>
+
+</div>
+
+
+<h2>
+REPAIR COMPLETE?
+</h2>
+
+<p>
+LOL.
+</p>
+
+<p>
+NO. 😄
+</p>
+
+<p>
+Ale možná
+je systém
+o něco lepší
+než předtím.
+</p>
+
+<p class="command">
+SYSTEM IMPROVED ✓
+
+MAINTENANCE CONTINUES...
+</p>
+
+
+<section class="next-module">
+
+<p class="next-label">
+NEXT SYSTEM MODULE_
+</p>
+
+<h2>
+🧹 CLEAN UP
+</h2>
+
+<p>
+BUGy jsme našli.
+</p>
+
+<p>
+Některé opravy
+už známe.
+</p>
+
+<p>
+A teď možná
+přichází čas
+na další věc.
+</p>
+
+<p>
+<strong>
+Přestat s sebou
+tahat všechno,
+co už nepotřebuju.
+</strong>
+</p>
+
+<a class="btn primary" href="cleanup.html">
+START CLEAN UP →
+</a>
+
+</section>
+
+
+<a class="btn" href="repair-007.html">
+← PREVIOUS REPAIR: CLOSE IT
+</a>
+
+<a class="btn" href="repair.html">
+← BACK TO SYSTEM REPAIR
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+REPAIR 008 INSTALLED ✓
+
+<br><br>
+
+<span class="blue">
+SYSTEM REPAIR SERIES COMPLETE.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL LEARNING ●
+</span>
+
+</footer>
+
+
+</main>
+
+</body>
+
+</html>
