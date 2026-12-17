@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="cs">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<meta name="theme-color" content="#080a09">
+
+<title>REPAIR 004 | LILIANA OS</title>
+
+<style>
+
+:root{
+  --bg:#080a09;
+  --text:#f2f5f3;
+  --muted:#919a94;
+  --green:#68ff91;
+  --blue:#61d8ff;
+  --line:#253039;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #102027 0,
+      #080a09 36%
+    );
+
+  color:var(--text);
+
+  font-family:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Consolas,
+    monospace;
+
+  line-height:1.7;
+}
+
+.wrap{
+  max-width:680px;
+  margin:auto;
+  padding:18px 16px 72px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.green{
+  color:var(--green);
+}
+
+.blue{
+  color:var(--blue);
+}
+
+.hero{
+  padding:68px 0 45px;
+  border-bottom:1px solid var(--line);
+}
+
+.tag{
+  color:var(--blue);
+  font-size:12px;
+  letter-spacing:.09em;
+}
+
+h1{
+  font-size:clamp(36px,12vw,65px);
+  line-height:.96;
+  letter-spacing:-.055em;
+  margin:15px 0 24px;
+}
+
+h2{
+  font-size:25px;
+  line-height:1.25;
+  margin:42px 0 18px;
+}
+
+.content{
+  padding:45px 0;
+}
+
+.content p{
+  margin:0 0 22px;
+}
+
+.quote{
+  border-left:2px solid var(--blue);
+  padding:5px 0 5px 17px;
+  margin:32px 0;
+  font-size:21px;
+  line-height:1.45;
+}
+
+.log{
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      #101519,
+      #0b0e0c
+    );
+}
+
+.log strong{
+  display:block;
+  color:var(--blue);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:14px;
+}
+
+.check{
+  border:1px solid var(--blue);
+  border-radius:7px;
+  padding:20px 17px;
+  margin:34px 0;
+  background:#0b0f11;
+}
+
+.check-title{
+  color:var(--blue);
+  font-size:11px;
+  letter-spacing:.09em;
+  margin-bottom:15px;
+}
+
+.command{
+  color:var(--green);
+  font-size:19px;
+  font-weight:700;
+  margin:32px 0;
+  overflow-wrap:anywhere;
+}
+
+.status{
+  color:var(--blue);
+  font-weight:700;
+  margin:32px 0;
+}
+
+.btn{
+  display:flex;
+  align-items:center;
+
+  width:100%;
+  min-height:54px;
+
+  padding:14px 16px;
+  margin-top:12px;
+
+  border:1px solid var(--green);
+  border-radius:5px;
+
+  color:var(--green);
+  text-decoration:none;
+  font-weight:700;
+
+  overflow-wrap:anywhere;
+}
+
+.btn.primary{
+  background:var(--green);
+  color:#041007;
+}
+
+.btn:focus-visible{
+  outline:3px solid var(--blue);
+  outline-offset:3px;
+}
+
+.footer{
+  margin-top:45px;
+  padding-top:35px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--muted);
+}
+
+@media(max-width:380px){
+
+  .wrap{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .btn{
+    font-size:14px;
+  }
+
+  h2{
+    font-size:23px;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<main class="wrap">
+
+
+<header class="top">
+
+<span>
+LILIANA OS / REPAIR 004
+</span>
+
+<span class="green">
+SYSTEM ONLINE ●
+</span>
+
+</header>
+
+
+<section class="hero">
+
+<p class="tag">
+REPAIR 004 / STOP FIXING PEOPLE
+</p>
+
+<h1>
+NE KAŽDÉHO<br>
+MUSÍM OPRAVIT
+</h1>
+
+<p class="blue">
+UNAUTHORIZED REPAIR DETECTED...
+</p>
+
+<p>
+Já mám občas
+takovou krásnou vlastnost.
+</p>
+
+<p>
+Vidím problém
+a hned bych ho chtěla opravit.
+</p>
+
+<p>
+I když ten problém
+vůbec není můj.
+</p>
+
+<p>
+<strong>
+Výborně.
+
+Další směna zdarma. 😂
+</strong>
+</p>
+
+</section>
+
+
+<article class="content">
+
+
+<h2>
+Já ti pomůžu!
+</h2>
+
+<p>
+Někdo má problém.
+</p>
+
+<p>
+Něco mu nefunguje.
+</p>
+
+<p>
+Něco se mu nedaří.
+</p>
+
+<p>
+A já?
+</p>
+
+<p class="quote">
+<strong>
+„Počkej.
+
+Já ti s tím pomůžu.“
+</strong>
+</p>
+
+<p>
+A pomoc sama o sobě
+není špatná.
+</p>
+
+<p>
+Naopak.
+</p>
+
+<p>
+Jenže někdy
+se z pomoci
+stane úplně jiná věc.
+</p>
+
+<p>
+Najednou řeším
+cizí problémy,
+jako kdyby byly moje.
+</p>
+
+<p>
+A vlastní život?
+</p>
+
+<p>
+Ten si mezitím
+může počkat ve frontě. 😄
+</p>
+
+
+<h2>
+Když chci změnu víc než ten druhý
+</h2>
+
+<p>
+Tohle je docela zajímavý.
+</p>
+
+<p>
+Někdy totiž člověku
+radím.
+</p>
+
+<p>
+Vysvětluju.
+</p>
+
+<p>
+Pomáhám.
+</p>
+
+<p>
+Hledám řešení.
+</p>
+
+<p>
+A on?
+</p>
+
+<p>
+Vlastně nic.
+</p>
+
+<p>
+Nebo pořád dokola
+dělá to samé.
+</p>
+
+<p>
+Tak se snažím ještě víc.
+</p>
+
+<p class="quote">
+<strong>
+Jenže jak mám změnit
+někomu život,
+když on sám
+ho změnit nechce?
+</strong>
+</p>
+
+<p>
+To je docela dobrá otázka.
+</p>
+
+
+<div class="log">
+
+<strong>
+OLD REPAIR LOOP_
+</strong>
+
+<p>
+Vidím cizí problém.
+</p>
+
+<p>↓</p>
+
+<p>
+Nabídnu pomoc.
+</p>
+
+<p>↓</p>
+
+<p>
+Druhý nic nemění.
+</p>
+
+<p>↓</p>
+
+<p>
+Začnu se snažit víc.
+</p>
+
+<p>↓</p>
+
+<p>
+Jsem vyčerpaná.
+</p>
+
+<p>↓</p>
+
+<p>
+Problém pořád existuje.
+</p>
+
+<p>↓</p>
+
+<p>
+„Tak to zkusíme znovu.“
+</p>
+
+<p>↓</p>
+
+<p>
+REPAIR LOOP ACTIVE.
+</p>
+
+</div>
+
+
+<h2>
+Ne každý člověk je můj projekt
+</h2>
+
+<p>
+Tohle zní možná tvrdě.
+</p>
+
+<p>
+Ale není.
+</p>
+
+<p>
+Můžu mít člověka ráda.
+</p>
+
+<p>
+Můžu mu přát,
+aby se měl dobře.
+</p>
+
+<p>
+Můžu mu pomoct,
+když pomoc chce.
+</p>
+
+<p>
+Ale nemusím
+za něj odpracovat
+celý jeho život.
+</p>
+
+<p class="quote">
+<strong>
+Podpora není totéž
+co převzetí odpovědnosti.
+</strong>
+</p>
+
+<p>
+Každý má svůj systém.
+</p>
+
+<p>
+Svoje BUGy.
+</p>
+
+<p>
+Svoje rozhodnutí.
+</p>
+
+<p>
+A svoje aktualizace.
+</p>
+
+<p>
+Nemůžu přece
+instalovat update
+do člověka,
+který ho odmítá
+stáhnout. 😂
+</p>
+
+
+<h2>
+A co když ho mám ráda?
+</h2>
+
+<p>
+No právě.
+</p>
+
+<p>
+Tam je to
+celé mnohem těžší.
+</p>
+
+<p>
+Protože když mám
+někoho ráda,
+nechci jen stát
+a koukat,
+jak se trápí.
+</p>
+
+<p>
+Chci pomoct.
+</p>
+
+<p>
+Chci hledat řešení.
+</p>
+
+<p>
+Chci,
+aby to bylo lepší.
+</p>
+
+<p>
+Jenže někdy
+si potřebuju připomenout:
+</p>
+
+<p class="quote">
+<strong>
+Můžu někoho milovat.
+
+A zároveň nemůžu
+žít jeho život za něj.
+</strong>
+</p>
+
+<p>
+Můžu být oporou.
+</p>
+
+<p>
+Ale nemusím být
+jeho osobní opravárna
+otevřená nonstop.
+</p>
+
+
+<h2>
+Pomoc versus zachraňování
+</h2>
+
+<p>
+Pro mě je mezi tím
+docela velký rozdíl.
+</p>
+
+<p>
+Pomoc může vypadat takhle:
+</p>
+
+<p class="command">
+„CHCEŠ S TÍM POMOCT?“
+</p>
+
+<p>
+Zachraňování někdy vypadá:
+</p>
+
+<p class="command">
+„JÁ TO VYŘEŠÍM ZA TEBE.“
+</p>
+
+<p>
+A přesně tady
+se potřebuju zastavit.
+</p>
+
+<p>
+Protože ne každý problém,
+který dokážu vyřešit,
+je problém,
+který řešit musím.
+</p>
+
+
+<div class="check">
+
+<div class="check-title">
+REPAIR CHECK_
+</div>
+
+<p>
+Požádal mě ten člověk
+o pomoc?
+</p>
+
+<p>
+Chce vůbec něco změnit?
+</p>
+
+<p>
+Dělám to s ním,
+nebo místo něj?
+</p>
+
+<p>
+Co se stane,
+když přestanu všechno řešit já?
+</p>
+
+<p>
+Pomáhám proto,
+že opravdu chci?
+</p>
+
+<p>
+Nebo protože mám strach,
+co se stane,
+když nepomůžu?
+</p>
+
+<p>
+A nezapomínám přitom
+sama na sebe?
+</p>
+
+</div>
+
+
+<h2>
+Někdy je nejlepší pomoc nechat prostor
+</h2>
+
+<p>
+A tohle se
+mi vůbec nemusí líbit.
+</p>
+
+<p>
+Protože když vidím,
+že někdo dělá chybu,
+nejradši bych mu
+hned vysvětlila,
+jak se jí vyhnout.
+</p>
+
+<p>
+Jenže já taky
+neudělala všechna
+svá rozhodnutí správně.
+</p>
+
+<p>
+A spoustu věcí
+jsem pochopila
+až potom,
+co jsem je sama zažila.
+</p>
+
+<p>
+Tak proč bych měla čekat,
+že někdo jiný
+bude fungovat jinak?
+</p>
+
+<p class="quote">
+<strong>
+Někdy můžu ukázat dveře.
+
+Ale projít jimi
+musí ten člověk sám.
+</strong>
+</p>
+
+
+<h2>
+A když mě jeho problém ničí?
+</h2>
+
+<p>
+Pak už to není
+jen jeho problém.
+</p>
+
+<p>
+Protože moje energie,
+čas a hranice
+jsou taky důležité.
+</p>
+
+<p>
+Nemusím čekat,
+až budu úplně vyčerpaná,
+abych si směla říct:
+</p>
+
+<p class="command">
+„TOHLE UŽ NEDÁVÁM.“
+</p>
+
+<p>
+Někdy můžu pomoct
+jen do určité míry.
+</p>
+
+<p>
+Jindy potřebuju odstup.
+</p>
+
+<p>
+A někdy potřebuju
+chránit především sebe.
+</p>
+
+<p>
+To není pomsta.
+</p>
+
+<p>
+To je moje rozhodnutí
+o vlastním životě.
+</p>
+
+
+<h2>
+Nový program
+</h2>
+
+<p>
+Ne:
+</p>
+
+<p class="command">
+„MUSÍM HO OPRAVIT.“
+</p>
+
+<p>
+Spíš:
+</p>
+
+<p class="command">
+„MŮŽU NABÍDNOUT POMOC.
+
+ALE ZMĚNU
+MUSÍ CHTÍT I ON.“
+</p>
+
+<p>
+A když nechce?
+</p>
+
+<p>
+Nemusím se
+automaticky snažit
+dvakrát tolik.
+</p>
+
+<p>
+Protože:
+</p>
+
+<p class="quote">
+<strong>
+Moje odpovědnost
+končí tam,
+kde začíná
+rozhodnutí druhého člověka.
+</strong>
+</p>
+
+
+<h2>
+Takže už nikomu nepomůžu?
+</h2>
+
+<p>
+Ale prosím tě. 😄
+</p>
+
+<p>
+Samozřejmě že pomůžu.
+</p>
+
+<p>
+Když můžu.
+</p>
+
+<p>
+Když chci.
+</p>
+
+<p>
+Když to dává smysl.
+</p>
+
+<p>
+Jen se učím,
+že nemusím
+zachraňovat úplně všechno.
+</p>
+
+<p>
+A hlavně:
+</p>
+
+<p class="quote">
+<strong>
+Nemusím se sama ztratit,
+abych někomu jinému
+pomohla najít cestu.
+</strong>
+</p>
+
+
+<p class="status">
+REPAIR INSTALLED ✓
+
+<br><br>
+
+UNAUTHORIZED REPAIR:
+CANCELLED
+</p>
+
+
+<a class="btn primary" href="repair-005.html">
+NEXT REPAIR: ASK FOR HELP →
+</a>
+
+<a class="btn" href="repair-003.html">
+← PREVIOUS REPAIR: SAY NO
+</a>
+
+<a class="btn" href="repair.html">
+← BACK TO SYSTEM REPAIR
+</a>
+
+<a class="btn" href="bugs.html">
+← BACK TO BUGS
+</a>
+
+<a class="btn" href="index.html">
+← BACK TO SYSTEM
+</a>
+
+</article>
+
+
+<footer class="footer">
+
+REPAIR 004 INSTALLED ✓
+
+<br><br>
+
+<span class="blue">
+STOP FIXING PEOPLE.
+</span>
+
+<br><br>
+
+<span class="green">
+SYSTEM STILL LEARNING ●
+</span>
+
+</footer>
+
+
+</main>
+
+</body>
+</html>
